@@ -9,13 +9,14 @@ Pipeyield reads a Google Ads search terms report and sorts the searches with the
 
 ## Steps
 
-1. Call the `start_review` tool from the `pipeyield` server. It takes no arguments.
-2. Give the user the link it returns. Tell them to open it, upload their Google Ads search terms report there (the last 30–90 days, exported as CSV or Excel), and come back when it's done. The link works for 24 hours.
-3. When the user says it's uploaded, call `get_review` with the `grant` from step 1.
-   - `waiting`: not uploaded yet. Remind the user of the link and wait for them.
-   - `working`: call `get_review` again in about 30 seconds. If it says it's taking longer than usual, tell the user they can leave an email on the review page to get the result by email.
+1. Call the `review_search_terms` tool from the `pipeyield` server with `source` set to `upload`. If the server lists `start_review` instead, call that; it takes no arguments.
+2. If the tool returns an upload link, give it to the user. Tell them to open it, upload their Google Ads search terms report as CSV or `.xlsx`, and come back to Claude once it's uploaded. Recommend exporting the last 90 days. The link expires 24 hours after it's issued. If the tool returns a limit instead, relay the tool's instructions.
+3. When the user says it's uploaded, call `get_search_terms_review` (or `get_review`, if that is the name the server lists) with the `grant` from step 1.
+   - `waiting`: no upload is ready for this chat. Relay the tool's instructions for uploading or retrying.
+   - `working`: follow the tool's polling instructions. If it says it's taking longer than usual, tell the user they can leave an email to get the result if the review page shows the email field.
    - `done`: show the review to the user as it is. Don't change the numbers or add your own figures.
-   - `expired`: call `start_review` for a new link.
+   - `capped` or `failed`: tell the user what stopped the review and relay the tool's next step.
+   - `expired`: start again with step 1 for a new link.
 
 ## Rules
 
