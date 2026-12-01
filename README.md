@@ -2,7 +2,7 @@
 
 **Free review in your browser, no install: [pipeyield.com/review](https://pipeyield.com/review?utm_source=github&utm_medium=readme)**
 
-Upload one Google Ads search terms export. Every search you could exclude comes with its reason, so you can check it against the calls you've already made. Nothing changes in your account until you add the negatives yourself: you approve every change.
+Upload one Google Ads search terms export. Every search you could exclude comes with its reason, so you can check it against the calls you've already made. Uploading a report doesn't change your Google Ads account.
 
 You also get one number first: **about how much goes to searches you can exclude**.
 
@@ -56,7 +56,7 @@ Tip: if the business only sells in some places, fill in "Where does this busines
 - **A business profile you can correct:** what the account sells and where it sells, and the review re-runs with your correction.
 
 ## What it can't tell you
-It reads the words people searched and the clicks and conversions in your file. It can't see who became a customer, so check any high-spend row before you exclude it. Nothing changes in your Google Ads account until you add the negatives yourself.
+It reads the words people searched and the clicks and conversions in your file. It can't see who became a customer, so check any high-spend row before you exclude it. An uploaded report changes nothing in your Google Ads account.
 
 ## Your data
 - The file is uploaded to our server over HTTPS and reviewed there. This repo holds only the plugin client, which never connects to your Google Ads account.
