@@ -1,0 +1,15 @@
+# Changelog
+
+Notable changes in 0.1.2.
+
+## [0.1.2] - 2026-12-02
+### Added
+- `skills/google-ads-search-terms-review/`: the free local skill from Pipeyield/google-ads-search-terms-review. Its final pre-move commit there was `f62f367`. It comes with its reference files, its two Python scripts and its tests in `tests/`.
+- `docs/safety.md` and `AGENTS.md`.
+- Pull-request CI that compares the manifest versions, checks skill front-matter delimiters, names and description lengths, and runs the tests.
+### Changed
+- `skills/search-term-review/SKILL.md` names the connector's current tools (`review_search_terms` with `source` set to `upload`, then `get_search_terms_review`) and falls back to `start_review` and `get_review` when only those are listed.
+- `server.json` version aligned with the plugin version (it said 0.1.0 while the plugin said 0.1.1).
+- `SECURITY.md` lists what the repository contains.
+
+Earlier changes are in the commit history.

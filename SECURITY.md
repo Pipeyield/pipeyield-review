@@ -8,4 +8,4 @@ We read every report and reply by email.
 
 ## What this repository holds
 
-Only the plugin: its manifest, one skill file of instructions for Claude, and the README. The review itself runs on Pipeyield's server. The plugin never connects to a Google Ads account, and the search terms file is uploaded on pipeyield.com, not through the chat.
+The repository contains the Claude plugin and its remote connector configuration, two skills, tests, CI and documentation. The hosted review runs on Pipeyield's server. The plugin uses Pipeyield's connector for connected Google Ads reviews. The other skill, `google-ads-search-terms-review`, has two Python scripts that use only Python's standard library.

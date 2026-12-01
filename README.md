@@ -32,6 +32,9 @@ One export from Google Ads: **Campaigns → Insights and reports → Search term
 1. **In the browser, no install:** [pipeyield.com/review](https://pipeyield.com/review?utm_source=github&utm_medium=repo)
 2. **From inside Claude, with this plugin:** in Claude Code (2.1.275 or later), run `/plugin install pipeyield-review --marketplace Pipeyield/pipeyield-review`, or `/plugin marketplace add Pipeyield/pipeyield-review` and then `/plugin install pipeyield-review@pipeyield`. On claude.ai or the Claude desktop app, open Settings → Connectors → Add custom connector, name it `Pipeyield` and enter `https://app.pipeyield.com/mcp` (no sign-in). Then ask Claude to review your search terms; it gives you an upload link (it works for 24 hours). Upload the export on Pipeyield's page. Pipeyield reads the cost figures from the file and calculates the totals. The result shows in the chat. Results may end with one line about Pipeyield's paid weekly plan.
 
+## Review an export locally
+An assistant with Python 3.10 or later can use `skills/google-ads-search-terms-review/`, a free skill, to review a supported Google Ads search terms export. It needs no account with us and doesn't connect to your Google Ads account. Its bundled Python scripts use only the standard library. They calculate totals when the export supports them and check proposed negatives against protected searches and the keywords supplied. If your assistant sends export data to a provider, check that provider's data terms. Check every negative before you add it. This skill was moved here from Pipeyield/google-ads-search-terms-review. More in [docs/safety.md](docs/safety.md).
+
 ## Example prompts
 
 1. **`Review my Google Ads search terms with Pipeyield.`**
