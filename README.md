@@ -6,7 +6,7 @@ Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your 
 
 Every search it suggests excluding comes with a reason, so you can check each one against what you know.
 
-Nothing in your Google Ads account changes unless you switch on changes in Claude. Claude can add only your review's negatives. You can undo a change in the same chat, or remove the negatives in Google Ads. Before you switch changes on, read [Changes in your Google Ads account](#changes-in-your-google-ads-account).
+Pipeyield doesn't make changes in your Google Ads account; you add the negatives yourself.
 
 If this helps, a star helps others find it.
 
@@ -14,7 +14,7 @@ If this helps, a star helps others find it.
 
 1. **claude.ai or the Claude desktop app:** open Customize → Connectors and add **Pipeyield** from Claude's connector directory. On a Team or Enterprise plan, an owner adds it first.
 2. **Claude Code:** run `/plugin marketplace add Pipeyield/pipeyield-review`, then `/plugin install pipeyield-review@pipeyield`.
-3. **Ask Claude:** `Review my Google Ads search terms with Pipeyield.` Claude gives you a link to upload your search terms export, no Pipeyield account needed. You can also connect your Google Ads account instead.
+3. **Ask Claude:** `Review the search terms in my connected Google Ads account with Pipeyield.` Sign in to Pipeyield when Claude asks, and connect Google Ads on Pipeyield's pages.
 
 More ways to run it, including a custom connector URL, are under [Ways to run it](#ways-to-run-it).
 
@@ -56,7 +56,7 @@ For an upload review, one export from Google Ads: **Campaigns → Insights and r
 
 In Claude you can review in two ways:
 - **Upload an export (no sign-in).** Ask Claude to review a search terms report. It gives you an upload link that works for 24 hours. Upload the export on Pipeyield's page, and the result shows in the chat. Pipeyield reads the cost figures from the file and calculates the totals. The result may end with one line about Pipeyield's paid weekly plan.
-- **Connect your Google Ads account.** Sign in to Pipeyield when Claude asks, and connect Google Ads on Pipeyield's pages. Your first audit starts a 14-day free trial, no card. Trial eligibility is checked per company and per Google Ads account over 365 days.
+- **Connect your Google Ads account.** Sign in to Pipeyield when Claude asks, and connect Google Ads on Pipeyield's pages. Your first connected review starts a 14-day free trial, no card. Trial eligibility is checked per company and per Google Ads account over 365 days.
 
 For local setup, open the [skill folder](skills/google-ads-search-terms-review/).
 
@@ -75,7 +75,7 @@ An assistant with Python 3.10 or later can use `skills/google-ads-search-terms-r
    The standard chat result for an upload gives the spend on possible exclusions, lists the negatives to paste and explains up to five suggestions. The spend is a monthly figure, except for a file covering under 14 days, where it is for the days in the file. The review page explains every suggested exclusion.
 
 4. **`Where is my Google Ads search spend wasted?`**
-   For a connected account during a trial or on a paid plan. Claude asks you to sign in to Pipeyield the first time, then starts the review and shows how many searches to exclude, check and keep and, when it suggests exclusions, a spend figure for them, with a link to the full review in Pipeyield. The answer can also include audit counts and statuses.
+   For a connected account during a trial or on a paid plan. Claude asks you to sign in to Pipeyield the first time, then starts the review and shows how many searches to exclude, check and keep and, when it suggests exclusions, a spend figure for them, with a link to the full review in Pipeyield.
 
 Tip: if the business only sells in some places, fill in "Where does this business sell?" on the upload page, so searches from other places can be excluded.
 
@@ -89,25 +89,10 @@ Tip: if the business only sells in some places, fill in "Where does this busines
 - **The download:** a CSV file, or copy the list and paste it into a negative keyword list (Tools → Shared library → Exclusion lists → Negative keyword lists). Filter by campaign when the file has several.
 - **A business profile you can correct:** what the account sells and where it sells, and the review re-runs with your correction.
 
-## Changes in your Google Ads account
-### Adding negatives
-Having Pipeyield add negatives for you requires a connected Google Ads account on a trial or paid plan. In Claude, you choose them from that account's weekly review. This plugin tells Claude to show each negative with its campaign and ask for your yes before adding or removing it.
-
-### Before you approve any change
-If you use the connector without this plugin, ask Claude to check the account name and customer ID against the change record before it previews Undo. For any change, ask Claude to show the account and every negative with its campaign, then wait for your yes. Pipeyield's server acts when Claude sends the confirmed request, and it can't see whether you said yes in the chat. Check that preview before you approve a change.
-
-### Undo
-When an attempt to add negatives succeeds, or its result is unclear, save the change ID, if you got one, with the name and customer ID of the Google Ads account. To undo in Claude, you need access to Pipeyield from Claude and that Google Ads account still connected to Pipeyield. Switch on changes in Claude if asked.
-
-This plugin uses the 20 newest change records to find the one you mean. It doesn't preview Undo for an earlier-chat change outside them from a saved ID, because the preview doesn't name the account: email hello@pipeyield.com, or check Google Ads change history and remove the negatives there. If Claude can't undo a change, find those negatives in Google Ads change history and remove them there. If your trial or paid plan stays ended, Pipeyield deletes its change records in its 30-day cleanup; after that, find those negatives in Google Ads change history and remove them there.
-
-For a change from an earlier chat, or one with an unclear result, check in Google Ads change history that each negative still in a previewed campaign is the original one that change added, before you approve Undo. If you can't check that, handle the removal in Google Ads.
-
 ## Known limits
 - The search terms review reads the words people searched and their figures. It can't see who became a customer, so check any high-spend row before you exclude it.
 - AI helps sort the searches, so a suggestion can be wrong. Check each one before you add it.
 - In Claude, the standard result for an uploaded report explains up to five suggestions. The review page explains every suggested exclusion.
-- Pipeyield's server can't see whether you said yes in the chat. Check each change preview before you approve it.
 
 ## Your data
 - This repository includes the plugin and a local review skill. They contain no Google credentials. If you connect Google Ads, you do it on Pipeyield's pages, and Pipeyield's server holds that connection.
@@ -119,10 +104,7 @@ For a change from an earlier chat, or one with an unclear result, check in Googl
 ## Weekly reviews and plans
 Free uploads generally allow one review per Google Ads account per month, with up to 10 free reviews per network per month. A report whose campaign names are all generic, such as "Campaign 1", is counted by your network and those names instead of by account. Paid plans review connected accounts every week. Instead of connecting, you can add a scheduled Google Ads script or upload a file each week. Weekly reviews can include undecided searches again. An excluded search can return if it spends again. A kept search can return if its spend rises by more than 50% or it records new conversions.
 
-- **One account:** $79 a month.
-- **Up to 10 accounts:** $149 a month.
-
-Tax included. Cancel anytime. During your 14-day trial, you can choose one Google Ads account to keep connected for one free review a month in Pipeyield after the trial ends. Uploads and connected checks share that allowance when Pipeyield can match the upload to the account. Pipeyield disconnects the account after 180 days without a free review. More than 10 accounts? Email hello@pipeyield.com. Current plans: [pipeyield.com/pricing](https://pipeyield.com/pricing?utm_source=github&utm_medium=readme)
+During your 14-day trial, you can choose one Google Ads account to keep connected for one free review a month in Pipeyield after the trial ends. Uploads and connected checks share that allowance when Pipeyield can match the upload to the account. Pipeyield disconnects the account after 180 days without a free review. Current plans: [pipeyield.com/pricing](https://pipeyield.com/pricing?utm_source=github&utm_medium=readme)
 
 ## Links
 - [Connect Claude to Google Ads: your options, compared](https://pipeyield.com/guides/connect-claude-to-google-ads?utm_source=github&utm_medium=readme)
