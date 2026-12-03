@@ -8,4 +8,4 @@ We read every report and reply by email.
 
 ## What this repository holds
 
-The repository contains the Claude plugin and its remote connector configuration, two skills, tests, CI and documentation. The hosted review runs on Pipeyield's server. The plugin uses Pipeyield's connector for connected Google Ads reviews. The other skill, `google-ads-search-terms-review`, has two Python scripts that use only Python's standard library.
+The repository contains the Claude plugin in `plugin/` (one skill and the remote connector configuration), a separate local skill, tests, CI and documentation. The hosted review runs on Pipeyield's server. The plugin uses Pipeyield's connector for connected Google Ads reviews. The local skill, `google-ads-search-terms-review`, has two Python scripts that use only Python's standard library.
