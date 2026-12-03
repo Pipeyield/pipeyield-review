@@ -9,7 +9,7 @@
     {
       "name": "pipeyield-review",
       "source": "./",
-      "description": "A free Google Ads search-term review by Pipeyield: the searches to exclude, each with its reason, and negatives ready to paste. You upload the report on Pipeyield's page; it never goes through the chat. Results may end with one line about Pipeyield's paid weekly plan."
+      "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding. Nothing in your Google Ads account changes unless you switch on changes in Claude."
     }
   ]
 }
