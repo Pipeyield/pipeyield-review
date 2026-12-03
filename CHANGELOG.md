@@ -2,6 +2,12 @@
 
 Notable changes in 0.1.2.
 
+## [0.2.0] - 2026-12-03
+### Changed
+- The plugin, listing and README are rewritten for Pipeyield as an AI Google Ads analyst inside Claude. The plugin keeps its name, `pipeyield-review`.
+- Nothing in a Google Ads account changes unless the user switches on changes in Claude. The skill shows the exact negatives and asks for a yes before adding or undoing them.
+- The `google-ads-analyst` skill replaces `search-term-review` and works on a connected Google Ads account.
+
 ## [0.1.2] - 2026-12-02
 ### Added
 - `skills/google-ads-search-terms-review/`: the free local skill from Pipeyield/google-ads-search-terms-review. Its final pre-move commit there was `f62f367`. It comes with its reference files, its two Python scripts and its tests in `tests/`.
