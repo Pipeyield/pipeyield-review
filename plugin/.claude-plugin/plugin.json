@@ -1,0 +1,26 @@
+{
+  "name": "pipeyield",
+  "displayName": "Pipeyield",
+  "version": "0.2.1",
+  "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding. Nothing in your Google Ads account changes unless you switch on changes in Claude.",
+  "author": {
+    "name": "Pipeyield",
+    "url": "https://pipeyield.com"
+  },
+  "homepage": "https://pipeyield.com",
+  "repository": "https://github.com/Pipeyield/pipeyield-review",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://pipeyield.com/privacy",
+  "termsOfServiceUrl": "https://pipeyield.com/terms",
+  "supportUrl": "https://github.com/Pipeyield/pipeyield-review/issues",
+  "documentationUrl": "https://github.com/Pipeyield/pipeyield-review#readme",
+  "keywords": [
+    "google-ads",
+    "google-ads-analyst",
+    "search-terms",
+    "negative-keywords",
+    "ppc",
+    "marketing"
+  ]
+}
