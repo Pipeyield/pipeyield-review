@@ -8,12 +8,12 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 
 def main():
-    plugin = json.loads((ROOT / ".claude-plugin" / "plugin.json").read_text(encoding="utf-8"))["version"]
+    plugin = json.loads((ROOT / "plugin" / ".claude-plugin" / "plugin.json").read_text(encoding="utf-8"))["version"]
     server = json.loads((ROOT / "server.json").read_text(encoding="utf-8"))["version"]
     errors = []
     if plugin != server:
         errors.append(f"plugin.json {plugin} and server.json {server} differ")
-    for skill in sorted((ROOT / "skills").glob("*/SKILL.md")):
+    for skill in sorted([*(ROOT / "skills").glob("*/SKILL.md"), *(ROOT / "plugin" / "skills").glob("*/SKILL.md")]):
         text = skill.read_text(encoding="utf-8").replace("\r\n", "\n")
         m = re.match(r"---\n(.*?)\n---\n", text, re.S)
         if not m:

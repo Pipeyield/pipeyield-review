@@ -2,6 +2,10 @@
 
 Notable changes in 0.1.2.
 
+## [0.2.1] - 2026-12-03
+### Changed
+- The Claude plugin now lives in `plugin/` and is named `pipeyield` (was `pipeyield-review`): its manifest and icon, the connector address, the `google-ads-analyst` skill, a README and the license.
+
 ## [0.2.0] - 2026-12-03
 ### Changed
 - The plugin, listing and README are rewritten for Pipeyield as an AI Google Ads analyst inside Claude. The plugin keeps its name, `pipeyield-review`.
