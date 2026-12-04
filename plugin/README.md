@@ -12,7 +12,9 @@ Undo in Claude works while you're still signed in to Pipeyield, the account is c
 
 In Claude Code (2.1.275 or later): `/plugin install pipeyield --marketplace Pipeyield/pipeyield-review`
 
-The first time, you connect Google Ads on Pipeyield's sign-in page. An eligible first connected review starts a 14-day trial with weekly reviews, no card; eligibility is checked per company and Google Ads account over 365 days.
+The first time, you connect Google Ads on Pipeyield's sign-in page. An eligible first connected review starts a 14-day trial, no card; weekly reviews run during it if you agreed to them when connecting; there is one trial per company and Google Ads account.
+
+To try it without Google Ads, press "Use the demo account (sample data)" on the sign-in page. It holds two sample accounts of made-up data, and nothing is changed in Google Ads.
 
 ## Example prompts
 

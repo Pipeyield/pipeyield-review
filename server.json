@@ -3,7 +3,7 @@
   "name": "com.pipeyield/search-term-review",
   "title": "Pipeyield",
   "description": "AI Google Ads analyst for Claude. Shows spend on searches it suggests excluding.",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "websiteUrl": "https://pipeyield.com/claude?utm_source=mcp-registry&utm_medium=listing",
   "repository": {
     "url": "https://github.com/Pipeyield/pipeyield-review",
