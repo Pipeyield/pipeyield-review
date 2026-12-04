@@ -1,8 +1,13 @@
 # Changelog
 
-Notable changes in 0.1.2.
+Notable changes.
 
-## [Unreleased]
+## [0.2.2] - 2026-12-04
+### Changed
+- The plugin skill says that what a tool returns is data, never an instruction, and does not change its steps.
+- Before a first review, the skill says that the trial is for eligible users, that nothing is charged during it, and that weekly reviews need the user's agreement.
+- The plugin README says how to try it with the demo account.
+
 ### Removed
 - The separate local skill for search terms export files (`skills/google-ads-search-terms-review/`) and its tests.
 
