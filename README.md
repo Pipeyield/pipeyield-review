@@ -7,7 +7,7 @@
 /pipeyield:google-ads-analyst review my connected account
 ```
 
-Needs Claude Code 2.1.275 or later. If asked, confirm the marketplace and choose an installation scope. If the plugin stays pending, run `/reload-plugins` (add `--force` if it says to). If asked, follow the link to sign in to Pipeyield and connect Google Ads.
+Needs Claude Code 2.1.275 or later. If asked, confirm the marketplace and choose an installation scope. If the plugin stays pending, run `/reload-plugins` (add `--force` if it says to). If asked, follow the link to sign in to Pipeyield and connect Google Ads. If Claude Code says `plugin:pipeyield:pipeyield` needs you to sign in again, run `/mcp` to re-authenticate.
 
 Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding. In Claude, it also flags campaigns limited by budget, conversion tracking that is missing or possibly broken, and disapproved ads.
 
