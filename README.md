@@ -63,9 +63,9 @@ Plans and current prices: [pipeyield.com/pricing](https://pipeyield.com/pricing?
 - The review reads the words people searched and their figures. It can't see who became a customer, so check any high-spend row before you exclude it.
 - AI helps sort the searches, so a suggestion can be wrong. Check each one before you add it.
 
-## Also in this repository
+## Safety
 
-`skills/google-ads-search-terms-review/` is a separate free skill that runs Python scripts on your own computer. See [docs/safety.md](docs/safety.md).
+See [docs/safety.md](docs/safety.md).
 
 ## License and feedback
 

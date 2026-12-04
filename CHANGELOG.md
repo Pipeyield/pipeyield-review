@@ -2,6 +2,10 @@
 
 Notable changes in 0.1.2.
 
+## [Unreleased]
+### Removed
+- The separate local skill for search terms export files (`skills/google-ads-search-terms-review/`) and its tests.
+
 ## [0.2.1] - 2026-12-03
 ### Changed
 - The Claude plugin now lives in `plugin/` and is named `pipeyield` (was `pipeyield-review`): its manifest and icon, the connector address, the `google-ads-analyst` skill, a README and the license.
