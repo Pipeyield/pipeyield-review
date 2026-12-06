@@ -1,19 +1,46 @@
 # Your AI Google Ads analyst, inside Claude.
 
-## Quick start in Claude Code
+Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.
+
+**[Add Pipeyield to Claude](https://pipeyield.com/claude?utm_source=github&utm_medium=readme)**
+
+```mermaid
+flowchart LR
+  A[Your Google Ads search terms] --> B[Pipeyield review] --> C[Exclude, check or keep] --> D[You decide what to add]
+```
+
+## Install in Claude Code
+
+Run these in a Claude Code session. Using claude.ai or the desktop app? See [Add Pipeyield to Claude](#add-pipeyield-to-claude).
 
 ```
-/plugin install pipeyield --marketplace Pipeyield/pipeyield-review
-/pipeyield:google-ads-analyst review my connected account
+/plugin marketplace add Pipeyield/pipeyield-review
+/plugin install pipeyield@pipeyield
 ```
 
-Needs Claude Code 2.1.275 or later. If asked, confirm the marketplace and choose an installation scope. If the plugin stays pending, run `/reload-plugins` (add `--force` if it says to). If asked, follow the link to sign in to Pipeyield and connect Google Ads. If Claude Code says `plugin:pipeyield:pipeyield` needs you to sign in again, run `/mcp` to re-authenticate.
+If your Claude Code is 2.1.275 or later, one line also works: `/plugin install pipeyield --marketplace Pipeyield/pipeyield-review`. Then run `/pipeyield:google-ads-analyst review my connected account`. If asked, confirm the marketplace and choose an installation scope. If the plugin stays pending, run `/reload-plugins` (add `--force` if it says to). If asked, follow the link to sign in to Pipeyield and connect Google Ads. If Claude Code says `plugin:pipeyield:pipeyield` needs you to sign in again, run `/mcp` to re-authenticate.
 
-Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding. In Claude, it also flags campaigns limited by budget, conversion tracking that is missing or possibly broken, and disapproved ads.
+## One example
 
-Nothing in your Google Ads account changes unless you switch on changes in Claude. Claude can add only your review's negatives. You can undo a change in the same chat, or remove the negatives in Google Ads.
+Ask:
 
-[pipeyield.com](https://pipeyield.com/?utm_source=github&utm_medium=readme)
+```
+How much of my Google Ads search spend goes to searches you suggest excluding?
+```
+
+Result for our sample account (made-up data, Nov 1 – Nov 30, 2026):
+
+| | |
+|---|---|
+| Spend on searches suggested for exclusion | $1,464 |
+| Search terms suggested for exclusion | 5 |
+| Examples | `free hris system`, `hr manager jobs` |
+
+Claude shows the counts and the spend, and links to the full list of search terms in Pipeyield. Weekly reviews can also show suggested negative keywords in the chat.
+
+In Claude, where available, it also flags campaigns limited by budget, conversion tracking that is missing or possibly broken, and disapproved ads.
+
+Nothing in your Google Ads account changes unless you switch on changes in Claude. Claude can add only the negatives from your weekly review, after you switch on changes and confirm the list. You can undo a change in the same chat, or remove the negatives in Google Ads.
 
 ## Add Pipeyield to Claude
 
@@ -26,7 +53,7 @@ The first time, you connect Google Ads on Pipeyield's sign-in page. If you're el
 
 ## How an AI assistant installs this
 
-- **In Claude Code (2.1.275 or later):** run `/plugin install pipeyield --marketplace Pipeyield/pipeyield-review`. The person confirms the marketplace and scope if asked; run `/reload-plugins` if the plugin stays pending (add `--force` if it says to). Installing starts nothing.
+- **In Claude Code (2.1.275 or later):** run `/plugin install pipeyield --marketplace Pipeyield/pipeyield-review`. The person confirms the marketplace and scope if asked; run `/reload-plugins` if the plugin stays pending (add `--force` if it says to). Installing the plugin does not start a review or a trial.
 - **On claude.ai or the Claude desktop app:** the person adds it: Customize → Connectors, then Pipeyield from the connector directory. On a Team or Enterprise plan, an owner adds it first.
 - **Remote MCP server:** `https://app.pipeyield.com/mcp` (Streamable HTTP, sign-in with OAuth). Its sign-in is made for Claude and Claude Code, the supported clients.
 - **Before starting a connected review, on every client** (showing a saved weekly review starts none): get the account's customer ID from `list_accounts`, name the account and its ID, say that an account's first eligible connected review sets it up for weekly reviews while a trial or plan is active (they can be stopped) and, for someone with no Pipeyield trial or plan yet, starts a 14-day trial with no card, and wait for their yes. A yes already given in the same chat for the same account is enough. Pass that ID on every call that starts or retries a review.
@@ -44,7 +71,7 @@ The first time, you connect Google Ads on Pipeyield's sign-in page. If you're el
 ## Example prompts
 
 - `Review the search terms in my connected Google Ads account with Pipeyield.`
-- `How much of my Google Ads search spend goes to searches I could exclude?`
+- `How much of my Google Ads search spend goes to searches you suggest excluding?`
 - `Show me this week's Pipeyield review.` (trial and paid plans)
 - `Add these negatives from my weekly Pipeyield review to Google Ads.` (trial and paid plans, for the accounts your plan covers and still connected to Pipeyield; after you switch on changes in Claude, with Google Ads access that allows changes, and you confirm the list first)
 
