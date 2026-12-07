@@ -36,7 +36,7 @@ Result for our sample account (made-up data, Nov 1 – Nov 30, 2026):
 | Search terms suggested for exclusion | 5 |
 | Examples | `free hris system`, `hr manager jobs` |
 
-Claude shows the counts and the spend, and links to the full list of search terms in Pipeyield. Weekly reviews can also show suggested negative keywords in the chat.
+For the keyword-matched searches it reviews, Claude shows how many to exclude, check, and keep, plus the spend on suggested exclusions. The link opens the individual reviewed searches in Pipeyield. Weekly reviews can also show suggested negative keywords in the chat.
 
 In Claude, where available, it also flags campaigns limited by budget, conversion tracking that is missing or possibly broken, and disapproved ads.
 
