@@ -1,8 +1,8 @@
 {
   "name": "pipeyield",
   "displayName": "Pipeyield",
-  "version": "0.2.2",
-  "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding. Nothing in your Google Ads account changes unless you switch on changes in Claude.",
+  "version": "0.2.3",
+  "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews reported search terms that matched your keywords and shows the spend on searches it suggests excluding.",
   "author": {
     "name": "Pipeyield",
     "url": "https://pipeyield.com"

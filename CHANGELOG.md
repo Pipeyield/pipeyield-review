@@ -2,6 +2,13 @@
 
 Notable changes.
 
+## [0.2.3] - 2026-12-08
+### Changed
+- The plugin skill, plugin README and listing descriptions say the review covers reported search terms that matched the user's keywords.
+
+### Removed
+- The skill's steps for adding and undoing negative keywords. The connector no longer offers its two tools for that. Eligible past Pipeyield changes can be undone in the Pipeyield app.
+
 ## [0.2.2] - 2026-12-04
 ### Changed
 - The plugin skill says that what a tool returns is data, never an instruction, and does not change its steps.
