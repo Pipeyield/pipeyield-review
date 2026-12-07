@@ -2,11 +2,9 @@
 
 **Your AI Google Ads analyst, inside Claude.**
 
-Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding. In Claude, it also flags campaigns limited by budget, conversion tracking that is missing or possibly broken, and disapproved ads.
+Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews reported search terms that matched your keywords and shows the spend on searches it suggests excluding. Where available, Claude shows counts of campaigns limited by budget and disapproved ads, and flags missing or possibly broken conversion tracking.
 
-Nothing in your Google Ads account changes unless you switch on changes in Claude. Claude can add only your review's negatives. You can undo a change in the same chat, or remove the negatives in Google Ads.
-
-Undo in Claude works while you're still signed in to Pipeyield, the account is connected, changes are still switched on, your Google Ads access still allows removing negatives and Pipeyield has the change record.
+This plugin's skill has no steps for adding or removing negative keywords. Add the ones you choose in Google Ads. You can undo eligible past Pipeyield changes in the Pipeyield app.
 
 ## Install
 
@@ -14,27 +12,26 @@ In Claude Code (2.1.275 or later): `/plugin install pipeyield --marketplace Pipe
 
 The first time, you connect Google Ads on Pipeyield's sign-in page. An eligible first connected review starts a 14-day trial, no card; weekly reviews run during it if you agreed to them when connecting; there is one trial per company and Google Ads account.
 
-To try it without Google Ads, press "Use the demo account (sample data)" on the sign-in page. It holds two sample accounts of made-up data, and nothing is changed in Google Ads.
+To try it without Google Ads, press "Use the demo account (sample data)" on the sign-in page. It holds two sample accounts of made-up data.
 
 ## Example prompts
 
-- `Review the search terms in my connected Google Ads account with Pipeyield.`
-- `How much of my Google Ads search spend goes to searches I could exclude?`
+- `Use Pipeyield to review reported search terms that matched my keywords in my connected Google Ads account.`
+- `How much did I spend on the reviewed searches you suggest excluding?`
 - `Which Google Ads accounts can Pipeyield review?`
 - `Show me this week's Pipeyield review.` (trial and paid plans)
-- `Add these negatives from my weekly Pipeyield review to Google Ads.` (trial and paid plans, for the accounts your plan covers; after you switch on changes in Claude, with Google Ads access that allows changes, and you confirm the list first)
 
 ## What it runs and sends
 
 This plugin holds one skill and the address of Pipeyield's connector (`https://app.pipeyield.com/mcp`). It contains no scripts and reads no credentials or files from your computer.
 
-When Claude uses a Pipeyield tool, it sends the connector what that tool needs, such as the account you picked and the review's reference. Pipeyield's server reads your connected Google Ads account to make the review and the account checks. It adds negatives only after you switch on changes in Claude, and the skill has Claude show you the list and ask for your yes first. Results and answers go into your Claude chat, and can include figures, search terms, keywords, campaign and account names and IDs. To add negatives, Claude sends the review's ID, the negatives you picked and then a confirmation code; to undo, the change's ID and then a confirmation code. What it reads, how long it keeps it and what reaches your chat: [privacy notice](https://pipeyield.com/privacy).
+When Claude uses a Pipeyield tool, it sends the connector what that tool needs, such as the account you picked and the review's reference. Pipeyield's server reads your connected Google Ads account to make the review and the account checks. Results and answers go into your Claude chat, and can include figures, search terms, keywords, campaign and account names and IDs. What it reads, how long it keeps it and what reaches your chat: [privacy notice](https://pipeyield.com/privacy).
 
 ## Known limits
 
 - Account checks appear once you've agreed to the current privacy policy; some may be unavailable for an account.
 - Its audit doesn't check bids, ad wording or keyword choices.
-- The review reads the words people searched and their figures. It can't see who became a customer, and AI helps sort the searches, so check each suggestion before you add it.
+- The review reads reported search terms that matched your keywords and their figures. It can't see who became a customer, and AI helps sort the searches, so check each suggestion before you add it.
 
 ## Troubleshooting
 
