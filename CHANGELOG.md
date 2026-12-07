@@ -2,7 +2,7 @@
 
 Notable changes.
 
-## [0.2.3] - 2026-12-08
+## [0.2.3] - 2026-12-07
 ### Changed
 - The plugin skill, plugin README and listing descriptions say the review covers reported search terms that matched the user's keywords.
 
