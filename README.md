@@ -1,12 +1,12 @@
 # Your AI Google Ads analyst, inside Claude.
 
-Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.
+Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews reported search terms that matched your keywords and shows the spend on searches it suggests excluding.
 
 **[Add Pipeyield to Claude](https://pipeyield.com/claude?utm_source=github&utm_medium=readme)**
 
 ```mermaid
 flowchart LR
-  A[Your Google Ads search terms] --> B[Pipeyield review] --> C[Exclude, check or keep] --> D[You decide what to add]
+  A[Reported search terms that matched your keywords] --> B[Pipeyield review] --> C[Exclude, check or keep] --> D[You decide what to add]
 ```
 
 ## Install in Claude Code
@@ -25,7 +25,7 @@ If your Claude Code is 2.1.275 or later, one line also works: `/plugin install p
 Ask:
 
 ```
-How much of my Google Ads search spend goes to searches you suggest excluding?
+How much did I spend on the reviewed searches you suggest excluding?
 ```
 
 Result for our sample account (made-up data, Nov 1 – Nov 30, 2026):
@@ -34,30 +34,29 @@ Result for our sample account (made-up data, Nov 1 – Nov 30, 2026):
 |---|---|
 | Spend on searches suggested for exclusion | $1,464 |
 | Search terms suggested for exclusion | 5 |
-| Examples | `free hris system`, `hr manager jobs` |
+| Examples from the full review in Pipeyield | `free hris system`, `hr manager jobs` |
 
-For the keyword-matched searches it reviews, Claude shows how many to exclude, check, and keep, plus the spend on suggested exclusions. The link opens the individual reviewed searches in Pipeyield. Weekly reviews can also show suggested negative keywords in the chat.
+For the keyword-matched searches it reviews, Claude shows how many to exclude, check, and keep, plus the spend on suggested exclusions. Follow the link to Pipeyield to see the individual reviewed searches.
 
-In Claude, where available, it also flags campaigns limited by budget, conversion tracking that is missing or possibly broken, and disapproved ads.
+Where available, Claude shows counts of campaigns limited by budget and disapproved ads, and flags missing or possibly broken conversion tracking.
 
-Nothing in your Google Ads account changes unless you switch on changes in Claude. Claude can add only the negatives from your weekly review, after you switch on changes and confirm the list. You can undo a change in the same chat, or remove the negatives in Google Ads.
+Pipeyield's Claude skill has no steps for adding or removing negative keywords. Add the ones you choose in Google Ads. You can undo eligible past Pipeyield changes in the Pipeyield app.
 
 ## Add Pipeyield to Claude
 
-1. **claude.ai or the Claude desktop app:** open Customize → Connectors and add **Pipeyield** from Claude's connector directory. On a Team or Enterprise plan, an owner adds it first.
+1. **claude.ai or the Claude desktop app:** open Plugins (or Customize → Connectors) and add **Pipeyield** from Claude's connector directory. On a Team or Enterprise plan, an organization owner enables it first.
 2. **Claude Code:** run `/plugin marketplace add Pipeyield/pipeyield-review`, then `/plugin install pipeyield@pipeyield`.
-3. **A custom connector:** where your plan allows it, you can add `https://app.pipeyield.com/mcp` yourself. On a Team or Enterprise plan, an owner adds it first.
-4. **Ask Claude:** `Review the search terms in my connected Google Ads account with Pipeyield.`
+3. **A custom connector:** where your plan allows it, you can add `https://app.pipeyield.com/mcp` yourself. On a Team or Enterprise plan, your organization adds it first.
+4. **Ask Claude:** `Use Pipeyield to review reported search terms that matched my keywords in my connected Google Ads account.`
 
 The first time, you connect Google Ads on Pipeyield's sign-in page. If you're eligible, your first connected review starts a 14-day free trial, no card. Eligibility is checked per company and Google Ads account over 365 days.
 
 ## How an AI assistant installs this
 
 - **In Claude Code (2.1.275 or later):** run `/plugin install pipeyield --marketplace Pipeyield/pipeyield-review`. The person confirms the marketplace and scope if asked; run `/reload-plugins` if the plugin stays pending (add `--force` if it says to). Installing the plugin does not start a review or a trial.
-- **On claude.ai or the Claude desktop app:** the person adds it: Customize → Connectors, then Pipeyield from the connector directory. On a Team or Enterprise plan, an owner adds it first.
+- **On claude.ai or the Claude desktop app:** the person opens Plugins (or Customize → Connectors) and adds Pipeyield from the connector directory. On a Team or Enterprise plan, an organization owner enables it first.
 - **Remote MCP server:** `https://app.pipeyield.com/mcp` (Streamable HTTP, sign-in with OAuth). Its sign-in is made for Claude and Claude Code, the supported clients.
-- **Before starting a connected review, on every client** (showing a saved weekly review starts none): get the account's customer ID from `list_accounts`, name the account and its ID, say that an account's first eligible connected review sets it up for weekly reviews while a trial or plan is active (they can be stopped) and, for someone with no Pipeyield trial or plan yet, starts a 14-day trial with no card, and wait for their yes. A yes already given in the same chat for the same account is enough. Pass that ID on every call that starts or retries a review.
-- **Before adding negatives:** show the account name and customer ID from the weekly review, and the preview's campaigns, exact negatives and match types. **Before undoing:** show the account and what the preview says would be removed, with any warning. Send a confirmation code only after their yes.
+- **Before starting a connected review, on every client** (showing a saved weekly review starts none): get the account's customer ID from `list_accounts`, name the account and its ID, and explain what the first review can start. Weekly reviews can start after the first review if the person agreed to them when connecting. They run while a trial or paid plan is active and can be stopped. For an eligible person with no Pipeyield trial or paid plan, the first review starts a 14-day trial with no card. Wait for their yes. A yes already given in the same chat for the same account is enough. Pass that ID on every call that starts or retries a review.
 - **What stays with the person:** signing in, connecting Google Ads and agreeing to terms.
 
 ## What you get
@@ -65,15 +64,14 @@ The first time, you connect Google Ads on Pipeyield's sign-in page. If you're el
 - In the chat: how many searches to exclude, check and keep, and the spend on the exclusions.
 - In the Pipeyield app, from the link in the chat: the searches themselves, in the full review.
 - Account checks in Claude, once you've agreed to the current privacy policy. Some checks may be unavailable for an account.
-- Questions about your Google Ads account, answered in Claude. Limits apply; after a trial or plan ends, this needs a Google Ads connection you chose to keep.
-- Weekly reviews (trial and paid plans) can also put suggested negatives, their match types and campaign names into your chat. A negative can repeat words people searched.
+- Where available, Claude can answer questions about your connected Google Ads account after you agree to the current privacy policy. Limits apply. After a trial or paid plan ends, this requires a Google Ads connection you chose to keep.
+- On trial and paid plans, Claude can show the latest saved weekly review summary and give you a link to open the review or reviews in Pipeyield.
 
 ## Example prompts
 
-- `Review the search terms in my connected Google Ads account with Pipeyield.`
-- `How much of my Google Ads search spend goes to searches you suggest excluding?`
+- `Use Pipeyield to review reported search terms that matched my keywords in my connected Google Ads account.`
+- `How much did I spend on the reviewed searches you suggest excluding?`
 - `Show me this week's Pipeyield review.` (trial and paid plans)
-- `Add these negatives from my weekly Pipeyield review to Google Ads.` (trial and paid plans, for the accounts your plan covers and still connected to Pipeyield; after you switch on changes in Claude, with Google Ads access that allows changes, and you confirm the list first)
 
 Plans and current prices: [pipeyield.com/pricing](https://pipeyield.com/pricing?utm_source=github&utm_medium=readme).
 
