@@ -2,6 +2,16 @@
 
 Notable changes.
 
+## [0.3.0] - 2026-12-28
+### Added
+- Four focused skills next to the general one: `google-ads-audit` (a check of the whole account, ranked by money at stake, ending with the wasted search spend), `negative-keywords` (the negatives from a search terms review, with undo), `wasted-spend` (spend on searches that don't fit the business, and keywords that spend without results, with pause and undo) and `search-terms` (the searches people typed before clicking, with spend, clicks and conversions). `google-ads-analyst` stays the general entry.
+- Changes from Claude (not Claude Code) are offered by the negative-keywords and wasted-spend skills. Nothing in the Google Ads account changes until the user confirms it.
+
+### Changed
+- The plugin is now named Google Ads Audit & PPC Agent by Pipeyield.
+- The descriptions, README and skill are updated for Pipeyield's new version.
+- The `google-ads-analyst` description covers the account's figures and settings and names the focused skills.
+
 ## [0.2.3] - 2026-12-07
 ### Changed
 - The plugin skill, plugin README and listing descriptions say the review covers reported search terms that matched the user's keywords.

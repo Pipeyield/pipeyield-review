@@ -9,7 +9,7 @@
     {
       "name": "pipeyield",
       "source": "./plugin",
-      "description": "Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews reported search terms that matched your keywords and shows the spend on searches it suggests excluding."
+      "description": "Google Ads agent for Claude: find likely wasted spend with a quick PPC audit of your search terms. Ask \"Where am I wasting ad spend?\", \"Audit my Google Ads search terms\" or \"Which searches should I block?\" On claude.ai, add negative keywords or pause keywords after you confirm the change."
     }
   ]
 }

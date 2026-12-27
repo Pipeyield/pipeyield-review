@@ -8,4 +8,4 @@ We read every report and reply by email.
 
 ## What this repository holds
 
-The repository contains the Claude plugin in `plugin/` (one skill and the remote connector configuration), a repository check, CI and documentation. The hosted review runs on Pipeyield's server. The plugin uses Pipeyield's connector for connected Google Ads reviews.
+The repository contains the Claude plugin in `plugin/` (five skills and the remote connector configuration), a repository check, CI and documentation. The hosted review runs on Pipeyield's server. The plugin uses Pipeyield's connector for connected Google Ads reviews.
