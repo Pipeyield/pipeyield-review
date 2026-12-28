@@ -38,7 +38,7 @@ For every other question about your account, and for changes, Claude uses Pipeyi
 
 This plugin holds five skills and the address of Pipeyield's connector (`https://app.pipeyield.com/mcp`). It contains no scripts and reads no credentials or files from your computer.
 
-When Claude uses a Pipeyield tool, it sends the connector what that tool needs, such as the account you picked and the review's reference. Pipeyield's server reads your connected Google Ads account to answer and to make the review. Results and answers go into your Claude chat, and can include figures, search terms, keywords, campaign and account names and IDs. What it reads, how long it keeps it and what reaches your chat: [privacy notice](https://pipeyield.com/privacy).
+When Claude uses a Pipeyield tool, it sends the connector what that tool needs, such as the account you picked and the review's reference. Pipeyield's server reads your connected Google Ads account to answer and to make the review. Results and answers go into your Claude chat, and can include figures, search terms, keywords, campaign and account names and IDs. Some results include a line promoting Pipeyield's paid plans. What it reads, how long it keeps it and what reaches your chat: [privacy notice](https://pipeyield.com/privacy).
 
 ## Known limits
 

@@ -2,12 +2,18 @@
 
 Notable changes.
 
+## [0.3.2] - 2026-12-28
+### Changed
+- The plugin's description and keywords are the same as in 0.2.3 again.
+- The `google-ads-analyst` skill's plan sentence no longer gives a web address.
+- The README files say that some results include a line promoting Pipeyield's paid plans.
+
 ## [0.3.1] - 2026-12-28
 ### Changed
 - For a change, such as pausing a keyword or adding negatives, Claude now uses Pipeyield's tools directly instead of a skill. The answer with the Confirm link could be cut short when a skill was open.
-- `google-ads-audit`, `wasted-spend` and `negative-keywords` answer from one review instead of many lookups.
+- `google-ads-audit`, `wasted-spend` and `negative-keywords` start from one review, and look up more only when it leaves something out.
 - `google-ads-analyst` helps people get started. Questions about the account go straight to Pipeyield's tools.
-- The average for "too expensive" leaves out brand campaigns. Beyond what the review itself lists, a keyword is suggested for a pause only when it had no conversions, at least 20 clicks, and spend of at least 5 times that average (or the target the user gave), up from 3 times.
+- Costs are compared with the target the user gave, or with an average that leaves out brand campaigns. Beyond what the review itself lists, a keyword is suggested for a pause only when it had no conversions, at least 20 clicks, and spend of at least 5 times that average (or the target the user gave), up from 3 times.
 - The `google-ads-audit` skill suggests raising a budget only when the user gave a target cost per conversion and the campaign meets it.
 - The `negative-keywords` skill says that a negative keyword doesn't block plurals and other close variants.
 - The plugin's display name is Pipeyield again.

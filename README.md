@@ -24,7 +24,7 @@ In Claude Code, if the plugin stays pending, run `/reload-plugins` (add `--force
 
 ## Free trial and plans
 
-A free trial can start with your first Google Ads lookup or review: no card, one trial per Pipeyield login and per Google Ads account. Then there's a free plan with monthly limits. Paid plans and current prices: [pipeyield.com/pricing](https://pipeyield.com/pricing?utm_source=github&utm_medium=readme).
+A free trial can start with your first Google Ads lookup or review: no card, one trial per Pipeyield login and per Google Ads account. Then there's a free plan with monthly limits. Paid plans and current prices: [pipeyield.com/pricing](https://pipeyield.com/pricing?utm_source=github&utm_medium=readme). Some results include a line promoting Pipeyield's paid plans.
 
 ## One example
 

@@ -3,7 +3,7 @@
   "name": "com.pipeyield/search-term-review",
   "title": "Pipeyield",
   "description": "Your AI agent for Google Ads, in Claude. Check search terms, wasted spend and budgets.",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "websiteUrl": "https://pipeyield.com/claude?utm_source=mcp-registry&utm_medium=listing",
   "repository": {
     "url": "https://github.com/Pipeyield/pipeyield-review",
