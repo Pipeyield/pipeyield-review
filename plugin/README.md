@@ -1,4 +1,4 @@
-# Pipeyield
+# Google Ads Audit & PPC Agent by Pipeyield
 
 Your AI agent for Google Ads, in Claude. Ask about your account in plain words: spend, campaigns, keywords, search terms, ads, budget pacing and recent changes.
 

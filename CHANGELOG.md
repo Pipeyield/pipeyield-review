@@ -2,6 +2,10 @@
 
 Notable changes.
 
+## [0.3.3] - 2026-12-28
+### Changed
+- The plugin's display name is Google Ads Audit & PPC Agent by Pipeyield, and its description and keywords are updated.
+
 ## [0.3.2] - 2026-12-28
 ### Changed
 - The plugin's description and keywords are the same as in 0.2.3 again.
