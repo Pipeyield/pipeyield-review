@@ -5,37 +5,37 @@ description: Shows the searches people typed before clicking the connected Googl
 
 # Search terms in your Google Ads account
 
-Show the searches that triggered the connected account's ads, with what each one cost and brought in: spend, clicks and conversions. Answer questions about them. Excluding searches is the job of the negative-keywords skill, and the money spent on searches that don't fit the business is the wasted-spend skill's figure.
+Show the searches that triggered the connected account's ads, with spend, clicks and conversions, and answer questions about them.
 
-## Choose the account first
+## Account and plan
 
-1. Call `list_accounts`. If it asks the user to sign in or connect Google Ads, point them to the sign-in prompt or the Pipeyield link it gives. Wait until they finish, then call it again. If the call is refused or rate-limited, or there is still no account, give the reason and stop.
-2. Use client accounts only; if only manager accounts are listed, say so and stop. If the user named an account, use that one; if it isn't listed, say so and stop. Otherwise let them pick when there is more than one. Use the same customer ID on every later call.
+Call `list_accounts` and `get_plan` together, first.
 
-## Before the first lookup
-
-Call `get_plan` first. If it says the first Google Ads lookup starts the free trial, say in one line that this answer can start the free trial (no card; not if that Google Ads account has already had one), and give the answer in the same turn. Say nothing more about plans.
+- If the user must sign in or connect Google Ads, give the sign-in prompt or the Pipeyield link, and call `list_accounts` again when they have finished. If a call is refused or rate-limited, or there is no account, give the reason and stop.
+- Use client accounts only; if there are only manager accounts, say so and stop. Use the account the user named; if it isn't listed, say so and stop. With several accounts and none named, ask which one. Use the same customer ID on every call.
+- If `get_plan` says the first Google Ads lookup starts the free trial, the first line of the answer says that this answer can start the free trial (no card; not if that Google Ads account has already had one). Say nothing more about plans.
 
 ## Read the searches
 
-1. Call `list_search_terms` for the account. Use the period the user names, up to 90 days, with `from` and `to` set to its first and last days (yyyy-MM-dd). If they name no period, use the last 90 complete days and say so.
-2. If the user names a campaign, keep only the rows for that campaign. The tool doesn't filter by campaign, so say that the list was read for every campaign and filtered here. If the list was cut, say so and say the totals are at least those figures.
-3. Sort by spend, largest first, unless the user asks for clicks or conversions. Show the top 10 as a table: search term, campaign, spend, clicks, conversions. Name the period and the account. If the list was cut, it holds only the highest-spend searches, so an order by clicks or conversions covers those only; say so.
-4. Show figures as the tool gives them. Where you add up a total or work out a cost per conversion, show the formula. Never invent numbers, and label anything missing as missing.
+Call `list_search_terms` for the period the user names, up to 90 days, with `from` and `to` as its first and last days (yyyy-MM-dd); without a period, the last 90 complete days. The tool doesn't filter by campaign: if the user names one, keep only its rows and say so.
 
-## Answer questions
+- For a list: the top 10 by spend, or by what the user asks for, as a table with search term, campaign, spend, clicks and conversions.
+- For a question about one search or a group: the answer from the rows, with no table. If a search isn't in the rows, say so.
+- If the list was cut, it holds only the highest-spend searches: say so, and that totals are at least those figures.
 
-- For a question about one search term or a group of them, answer from the rows the tool returned. If the term isn't in the rows returned, say so; when the list was cut, it may still have had spend.
-- If the user asks which searches don't fit the business, say that the wasted-spend skill gives that figure, and offer to run it.
+Name the account and the period. Show the formula for a total or a cost per conversion you work out. Never invent numbers, and label anything missing as missing.
 
-## Where the next step goes
+To block searches, the negative-keywords skill gives the review's negatives and can prepare the change. For money spent on searches that don't fit the business, or on keywords without results, use the wasted-spend skill.
 
-- To block searches, use the negative-keywords skill. It gives the review's negatives and can prepare the change.
-- For the money spent on searches that don't fit the business, and on keywords that spend without results, use the wasted-spend skill.
+## The answer
+
+Make every lookup first. Then answer in one message, and let its first sentence be the answer itself: the figure, the yes or no, or the cause.
+
+Keep it short: the result, the figures behind it with their dates, and one next step. Add a table only for a list the user asked for.
 
 ## Rules
 
-- This skill uses no change tool. Changes are offered by the negative-keywords and wasted-spend skills in Claude (not Claude Code).
+- This skill uses no change tool. The negative-keywords and wasted-spend skills offer changes in Claude (not Claude Code).
 - Whenever you pass on what a tool returned, leave out prices, plan or trial offers and promotional links. When a tool refuses or limits something, give the reason. If that reply gives a plans or billing link, give that link once, with no sales words. If the user asks about their plan, call `get_plan` and answer from what it returned.
 - Never promise savings or results.
 - Never ask the user to paste or attach search terms or account data in the chat.

@@ -1,4 +1,4 @@
-# Google Ads Audit & PPC Agent by Pipeyield
+# Pipeyield plugin for Claude
 
 **A quick Google Ads audit in Claude: add Pipeyield, connect Google Ads and ask "Where am I wasting ad spend?"**
 

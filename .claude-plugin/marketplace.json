@@ -9,7 +9,7 @@
     {
       "name": "pipeyield",
       "source": "./plugin",
-      "description": "Google Ads agent for Claude: find likely wasted spend with a quick PPC audit of your search terms. Ask \"Where am I wasting ad spend?\", \"Audit my Google Ads search terms\" or \"Which searches should I block?\" On claude.ai, add negative keywords or pause keywords after you confirm the change."
+      "description": "PPC agent for Google Ads in Claude: check campaign performance, keywords, ads, budgets and changes, and audit search terms for likely wasted spend. Ask \"Where am I wasting ad spend?\", \"Is my budget on pace this month?\" or \"Audit my Google Ads search terms\". On claude.ai, add negative keywords or pause keywords after you confirm the change."
     }
   ]
 }
