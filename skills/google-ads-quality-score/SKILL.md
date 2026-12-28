@@ -6,4 +6,4 @@ description: Breaks down Google Ads Quality Score for each keyword by its three 
 <!-- source: google-ads/quality-score/WORKFLOW.md -->
 Read [the full workflow](references/workflow.md) completely, then follow it.
 It relies on these files; read each one when the workflow points to it: [ad-text-rules.md](references/ad-text-rules.md), [connection.md](references/connection.md), [money-rules.md](references/money-rules.md), [negatives-workflow.md](references/negatives-workflow.md), [ppc-math.md](references/ppc-math.md), [safety.md](references/safety.md), [tools.md](references/tools.md).
-If a file cannot be read, stop and say the skill is not fully installed. Do not do the job from memory.
+If a file cannot be read, stop and say so: the skill is not complete without it. Do not do the job from memory.

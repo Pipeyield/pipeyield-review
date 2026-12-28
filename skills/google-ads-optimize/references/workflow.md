@@ -54,4 +54,4 @@ Optional: account; target cost per conversion or ROAS; campaign; a change the pe
 - [Google Ads API: keyword status values](https://developers.google.com/google-ads/api/reference/rpc/latest/AdGroupCriterionStatusEnum.AdGroupCriterionStatus)
 - [Store Growers: Target CPA (20-30% steps, 1-2 weeks)](https://www.storegrowers.com/target-cpa/)
 - [Optmyzr: keywords not converting (2-3 × target CPA)](https://www.optmyzr.com/blog/google-ads-keywords-not-converting/)
-- [Rule of three (statistics)](https://en.wikipedia.org/wiki/Rule_of_three_(statistics))
+- [Rule of three (statistics)](https://en.wikipedia.org/wiki/Rule_of_three_%28statistics%29)

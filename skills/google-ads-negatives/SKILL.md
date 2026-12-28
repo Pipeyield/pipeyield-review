@@ -6,4 +6,4 @@ description: Turns Google Ads search terms pasted into the chat into a negative 
 <!-- source: google-ads/negatives/WORKFLOW.md -->
 Read [the full workflow](references/workflow.md) completely, then follow it.
 It relies on these files; read each one when the workflow points to it: [money-rules.md](references/money-rules.md), [ppc-math.md](references/ppc-math.md).
-If a file cannot be read, stop and say the skill is not fully installed. Do not do the job from memory.
+If a file cannot be read, stop and say so: the skill is not complete without it. Do not do the job from memory.

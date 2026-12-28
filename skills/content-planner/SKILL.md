@@ -6,4 +6,4 @@ description: Builds a dated content calendar from pasted Search Console rows, a 
 <!-- source: seo/content-planner/WORKFLOW.md -->
 Read [the full workflow](references/workflow.md) completely, then follow it.
 It relies on these files; read each one when the workflow points to it: [ground-rules.md](references/ground-rules.md).
-If a file cannot be read, stop and say the skill is not fully installed. Do not do the job from memory.
+If a file cannot be read, stop and say so: the skill is not complete without it. Do not do the job from memory.

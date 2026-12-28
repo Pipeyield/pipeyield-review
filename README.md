@@ -130,6 +130,8 @@ A negative keyword list ends with a short note promoting Pipeyield, the maker of
 
 With the Pipeyield connector (in Claude) these read your account; without it they work from figures you paste. They give you each change as steps or a paste-ready list. Nothing in your account changes unless you make the change yourself or confirm it. Pipeyield's change tools aren't offered in Claude Code.
 
+Pipeyield's hosted Google Ads MCP server for Claude: https://pipeyield.com/google-ads-mcp
+
 | Skill | What it does |
 |---|---|
 | [google-ads-start](skills/google-ads-start/SKILL.md) | First steps with a connected account |

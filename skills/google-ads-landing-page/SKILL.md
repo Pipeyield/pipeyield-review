@@ -5,4 +5,4 @@ description: Checks whether a landing page is ready for Google Ads traffic. It c
 
 <!-- source: google-ads/landing-page/WORKFLOW.md -->
 Read [the full workflow](references/workflow.md) completely, then follow it.
-If a file cannot be read, stop and say the skill is not fully installed. Do not do the job from memory.
+If a file cannot be read, stop and say so: the skill is not complete without it. Do not do the job from memory.

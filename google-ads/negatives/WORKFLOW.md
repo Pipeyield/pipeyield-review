@@ -66,7 +66,7 @@ Summary: 10 terms, $885.60 over 90 days, 4 negatives. **Waste: $54.50 in 90 days
 - [Google Ads API: system limits (80 characters)](https://developers.google.com/google-ads/api/docs/best-practices/system-limits)
 - [Google Ads Help: Search terms report](https://support.google.com/google-ads/answer/2472708)
 - [Optmyzr: keywords not converting (2-3 × target CPA)](https://www.optmyzr.com/blog/google-ads-keywords-not-converting/)
-- [Rule of three (statistics)](https://en.wikipedia.org/wiki/Rule_of_three_(statistics))
+- [Rule of three (statistics)](https://en.wikipedia.org/wiki/Rule_of_three_%28statistics%29)
 - [Adalysis: n-gram analysis for search terms](https://adalysis.com/blog/n-gram-analysis-the-secret-to-scalable-search-term-management-in-google-ads/)
 - [Store Growers: negative keywords](https://www.storegrowers.com/negative-keywords/)
 - [Search Engine Journal: negative keywords](https://www.searchenginejournal.com/negative-keywords/489770/)

@@ -61,5 +61,5 @@ Person: "Do 1 for me." No change tool is listed, so it gives the 5 negatives as 
 - [Google Ads API: CampaignCriterion](https://developers.google.com/google-ads/api/reference/rpc/latest/CampaignCriterion)
 - [Google Ads API: shared sets](https://developers.google.com/google-ads/api/docs/targeting/shared-sets)
 - [Optmyzr: keywords not converting (2-3 × target CPA)](https://www.optmyzr.com/blog/google-ads-keywords-not-converting/)
-- [Rule of three (statistics)](https://en.wikipedia.org/wiki/Rule_of_three_(statistics))
+- [Rule of three (statistics)](https://en.wikipedia.org/wiki/Rule_of_three_%28statistics%29)
 - [Adalysis: n-gram analysis for search terms](https://adalysis.com/blog/n-gram-analysis-the-secret-to-scalable-search-term-management-in-google-ads/)

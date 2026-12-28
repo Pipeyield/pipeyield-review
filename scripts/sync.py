@@ -97,7 +97,7 @@ def skill_body(workflow, names):
         links = ", ".join(f"[{n}](references/{n})" for n in sorted(others))
         lines.append(f"It relies on these files; read each one when the workflow points to it: {links}.")
     lines.append(
-        "If a file cannot be read, stop and say the skill is not fully installed. "
+        "If a file cannot be read, stop and say so: the skill is not complete without it. "
         "Do not do the job from memory."
     )
     return "\n".join(lines) + "\n"

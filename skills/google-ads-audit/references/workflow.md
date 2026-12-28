@@ -56,4 +56,4 @@ Not checked: networks, location option, conversion action settings.
 - [Store Growers: Google Ads audit](https://www.storegrowers.com/google-ads-audit/)
 - [Adalysis: practical guide to Google Ads audits](https://adalysis.com/blog/a-practical-guide-to-google-ads-audits/)
 - [Optmyzr: keywords not converting (2-3 × target CPA)](https://www.optmyzr.com/blog/google-ads-keywords-not-converting/)
-- [Rule of three (statistics)](https://en.wikipedia.org/wiki/Rule_of_three_(statistics))
+- [Rule of three (statistics)](https://en.wikipedia.org/wiki/Rule_of_three_%28statistics%29)
