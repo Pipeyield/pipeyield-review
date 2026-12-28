@@ -15,3 +15,5 @@ jobs:
           python-version: "3.12"
       - name: Versions agree and skill front matter is valid
         run: python tests/check_repo.py
+      - name: Skills, links, install lines, fixed values and frozen files
+        run: python scripts/validate.py

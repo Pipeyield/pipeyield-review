@@ -39,6 +39,12 @@ COMMAND_START = re.compile(
     r"^\s*(/plugin |claude plugin |codex (plugin|mcp) |gemini (extensions|skills|mcp) |git clone |npx skills |cp -r |mkdir -p )"
 )
 
+# Values that must not change by accident. frozen.json can't guard them: its hashes are
+# made anew for every plugin version, also when one of these is wrong.
+CONNECTOR = "https://app.pipeyield.com/mcp"
+REGISTRY_NAME = "com.pipeyield/search-term-review"
+PLUGIN_NAME = "pipeyield"
+
 # Only these two docs may say "free trial": they explain the plugin's trial and plans.
 FREE_TRIAL_DOCS = {"docs/safety.md", "docs/plugin.md"}
 
@@ -166,6 +172,9 @@ def check_manifests(errors, skills):
             errors.append(f"{name}: missing (frozen at {frozen['base']})")
         elif hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest() != digest:
             errors.append(f"{name}: differs from {frozen['base']} (frozen)")
+    for path in sorted((ROOT / "plugin").rglob("*")):
+        if path.is_file() and rel(path) not in frozen["sha256"]:
+            errors.append(f"{rel(path)}: not in scripts/frozen.json, so a change would go unnoticed")
     for name in ("plugin", ".claude-plugin/plugin.json", ".mcp.json", ".agents", ".codex-plugin",
                  ".cursor-plugin", "plugin.json", "gemini-extension.json", "mcp.json"):
         if (ROOT / name).exists() and name != "plugin" and name != ".claude-plugin/plugin.json" or name == ".claude-plugin/plugin.json" and (ROOT / name).exists():
@@ -181,6 +190,31 @@ def check_manifests(errors, skills):
     if f"## [{version}]" not in read(ROOT / "CHANGELOG.md"):
         errors.append(f"CHANGELOG.md: no entry for {version}")
     return version
+
+
+def check_fixed_values(errors):
+    """Connector address, registry name, registry description and plugin name."""
+    server = json.loads(read(ROOT / "server.json"))
+    connector = json.loads(read(ROOT / "plugin" / ".mcp.json"))
+    plugin = json.loads(read(ROOT / "plugin" / ".claude-plugin" / "plugin.json"))
+    market = json.loads(read(ROOT / ".claude-plugin" / "marketplace.json"))
+    addresses = {
+        "plugin/.mcp.json": [s.get("url") for s in connector.get("mcpServers", {}).values()],
+        "server.json": [r.get("url") for r in server.get("remotes", [])],
+    }
+    for where, urls in addresses.items():
+        if urls != [CONNECTOR]:
+            errors.append(f"{where}: connector address {urls}, must be only {CONNECTOR}")
+    if server.get("name") != REGISTRY_NAME:
+        errors.append(f"server.json: registry name {server.get('name')}, must stay {REGISTRY_NAME}")
+    length = len(server.get("description", ""))
+    if not 1 <= length <= 100:
+        errors.append(f"server.json: description has {length} characters (1 to 100)")
+    if plugin.get("name") != PLUGIN_NAME:
+        errors.append(f"plugin/.claude-plugin/plugin.json: name {plugin.get('name')}, must stay {PLUGIN_NAME}")
+    names = [entry.get("name") for entry in market.get("plugins", [])]
+    if names != [PLUGIN_NAME]:
+        errors.append(f".claude-plugin/marketplace.json: plugin names {names}, must be only {PLUGIN_NAME}")
 
 
 def check_install_commands(errors):
@@ -254,6 +288,7 @@ def main():
     guides = check_guides(errors, guides_used)
     check_links(errors)
     version = check_manifests(errors, skills)
+    check_fixed_values(errors)
     check_install_commands(errors)
     check_coverage(errors, skills)
     check_generated(errors)
