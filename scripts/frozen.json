@@ -14,8 +14,8 @@
     ".claude-plugin/marketplace.json": "14b04b776f78a9a632ec3361c346bc6ca2fcdcd2e03da302168e42a0d57b2533",
     "server.json": "93a104c81f23ecd3343be2335f72d097a64c473b1bc31a5f0ada9c28e0600420",
     ".gitignore": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793",
-    ".github/workflows/pr-check.yml": "ef9dd9550b8f15bf9f1cb8693f06af4983733199c8b5f44e1ba9e4bd5a9a6193",
-    "tests/check_repo.py": "ea649af6d354a7833c92daba553dc363feade4ba913788410082422bc2b1e21b",
+    ".github/workflows/pr-check.yml": "fdf59b969dc46b91d7829ba5ac1e30eff004adc75543c5ddc737886adfc1aa0b",
+    "tests/check_repo.py": "e23816e53bdfed7554f479894df57c7fb7a93e72fb54fb2e0d64debba1118536",
     "LICENSE": "6647f7037b0a60c84869eae0285e54609d73ea49dc893d6a88d10a95b749aeac",
     "icon.png": "88853b32865ab4b21d4ea73b744fe8afddc5366c0653ba5c9128c9f04076600e"
   }
