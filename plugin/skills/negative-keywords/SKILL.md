@@ -13,13 +13,14 @@ Call `list_accounts` and `get_plan` together, first.
 
 - If the user must sign in or connect Google Ads, give the sign-in prompt or the Pipeyield link, and call `list_accounts` again when they have finished. If a call is refused or rate-limited, or there is no account, give the reason and stop.
 - Use client accounts only; if there are only manager accounts, say so and stop. Use the account the user named; if it isn't listed, say so and stop. With several accounts and none named, ask which one. Use the same customer ID on every call.
-- If `get_plan` says the first Google Ads lookup starts the free trial, the first line of the answer says that this answer can start the free trial (no card; not if that Google Ads account has already had one). Say nothing more about plans.
+- If `get_plan` says the first Google Ads lookup starts the free trial, the first line of the answer says that this answer can start the free trial (no card; not if that Google Ads account has already had one). Say nothing more about plans, except as the next rule says.
+- If any reply says that a trial has started or ended, the last line of the answer tells the user that, and what applies now. If that reply gives a plans link, add it to that line once, with no sales words.
 
 ## Get the negatives
 
 Call `review_search_terms` with the account. Its reply lists the searches to exclude with campaign, spend and the suggested negative, written with its match marks: `jobs` broad, `"plumbing course"` phrase, `[plumbing course]` exact. If it does, that one lookup is enough: answer from it. If the review is still being made, wait the time it gives, or about a minute, then call `get_search_terms_review` with the grant it returned, up to five times; after that, tell the user to ask again later.
 
-Only if the reply names no negatives, or reviews aren't available in this chat, call `get_weekly_review`: it can hold a saved review, or the latest one run on the Pipeyield website in the last 24 hours. Don't use a review for another account. If there are still none, say that the searches are in the full review in the Pipeyield app and give its link. Never make up negatives from the counts.
+Only if the reply names no negatives, or reviews aren't available in this chat, call `get_weekly_review`: it can hold a saved review, or the latest one run on the Pipeyield website in the last 24 hours. Don't use a review for another account. If there are still none, the last line of the answer says that the searches are in the full review in the Pipeyield app, with its link. If a reply said that the trial has ended, start that line with this news and what applies now. Never make up negatives from the counts.
 
 If the user names a word to block, look for searches with that word that converted or fit the business before you answer: `list_search_terms` for the last 90 days.
 

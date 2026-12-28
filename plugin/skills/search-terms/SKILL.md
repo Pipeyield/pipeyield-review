@@ -13,7 +13,8 @@ Call `list_accounts` and `get_plan` together, first.
 
 - If the user must sign in or connect Google Ads, give the sign-in prompt or the Pipeyield link, and call `list_accounts` again when they have finished. If a call is refused or rate-limited, or there is no account, give the reason and stop.
 - Use client accounts only; if there are only manager accounts, say so and stop. Use the account the user named; if it isn't listed, say so and stop. With several accounts and none named, ask which one. Use the same customer ID on every call.
-- If `get_plan` says the first Google Ads lookup starts the free trial, the first line of the answer says that this answer can start the free trial (no card; not if that Google Ads account has already had one). Say nothing more about plans.
+- If `get_plan` says the first Google Ads lookup starts the free trial, the first line of the answer says that this answer can start the free trial (no card; not if that Google Ads account has already had one). Say nothing more about plans, except as the next rule says.
+- If any reply says that a trial has started or ended, the last line of the answer tells the user that, and what applies now. If that reply gives a plans link, add it to that line once, with no sales words.
 
 ## Read the searches
 

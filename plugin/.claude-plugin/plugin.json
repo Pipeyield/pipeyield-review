@@ -1,7 +1,7 @@
 {
   "name": "pipeyield",
-  "displayName": "Google Ads Audit & PPC Agent by Pipeyield",
-  "version": "0.3.3",
+  "displayName": "Pipeyield",
+  "version": "0.3.4",
   "description": "PPC agent for Google Ads in Claude: check campaign performance, keywords, ads, budgets and changes, and audit search terms for likely wasted spend. Ask \"Where am I wasting ad spend?\", \"Is my budget on pace this month?\" or \"Audit my Google Ads search terms\". On claude.ai, add negative keywords or pause keywords after you confirm the change.",
   "author": {
     "name": "Pipeyield",

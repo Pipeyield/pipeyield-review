@@ -2,6 +2,16 @@
 
 Notable changes.
 
+## [0.3.4] - 2026-12-28
+### Added
+- Three skills: `performance-report` (how your campaigns did compared with the days before), `budget-pacing` (whether this month's spend is on pace) and `change-history` (recent changes in the account, from Google's change history of the last 28 days).
+
+### Changed
+- When a trial starts or has ended, the answer says so, with what applies now.
+- `google-ads-audit` and `wasted-spend` suggest checking conversion tracking when there are no conversions from at least 150 clicks, up from 100, and no longer say that it may be broken.
+- `wasted-spend` answers from the review first and offers to read a campaign's keywords. In a campaign it reads, it also names non-brand keywords that do convert, once they have enough clicks and spend, if a conversion costs at least 3 times your target (or the review's average). The decision stays with you.
+- The plugin's display name is Pipeyield again.
+
 ## Free skill pack - 2026-12-28
 ### Added
 - Free Google Ads, SEO and GEO skills: 36 skill folders in all. Each folder has a `SKILL.md` file and works on its own, from figures you paste or a page address.

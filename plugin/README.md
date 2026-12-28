@@ -1,4 +1,4 @@
-# Google Ads Audit & PPC Agent by Pipeyield
+# Pipeyield
 
 Your AI agent for Google Ads, in Claude. Ask about your account in plain words: spend, campaigns, keywords, search terms, ads, budget pacing and recent changes.
 
@@ -29,14 +29,17 @@ To look first without Google Ads, press "Use the demo account (sample data)" on 
 - `google-ads-analyst`: getting started. What Pipeyield can do in the chat, connecting Google Ads, choosing an account, and questions about your plan.
 - `google-ads-audit`: a check of the whole account: what to fix first, and the next step for each fix. On the free plan, reviews run on Pipeyield's website.
 - `negative-keywords`: the negative keywords from a Pipeyield search terms review. In Claude Code it gives the counts and a link to the full list.
-- `wasted-spend`: spend on searches that don't fit your business, and the costliest keywords without results.
+- `wasted-spend`: spend on searches that don't fit your business, and keywords that cost too much for what they bring.
 - `search-terms`: the searches people typed before clicking, with their spend, clicks and conversions, for a period or a campaign you name.
+- `performance-report`: how your campaigns did compared with the days before, in spend, clicks and conversions.
+- `budget-pacing`: whether this month's spend is on pace, and where the month would end at this rate.
+- `change-history`: recent changes in the account, from Google's change history of the last 28 days.
 
 For every other question about your account, and for changes, Claude uses Pipeyield's tools directly. They can prepare changes in Claude (not Claude Code), and undo them. Nothing in your Google Ads account changes until you confirm it. Typing yes in the chat doesn't confirm a change.
 
 ## What it runs and sends
 
-This plugin holds five skills and the address of Pipeyield's connector (`https://app.pipeyield.com/mcp`). It contains no scripts and reads no credentials or files from your computer.
+This plugin holds eight skills and the address of Pipeyield's connector (`https://app.pipeyield.com/mcp`). It contains no scripts and reads no credentials or files from your computer.
 
 When Claude uses a Pipeyield tool, it sends the connector what that tool needs, such as the account you picked and the review's reference. Pipeyield's server reads your connected Google Ads account to answer and to make the review. Results and answers go into your Claude chat, and can include figures, search terms, keywords, campaign and account names and IDs. Some results include a line promoting Pipeyield's paid plans. What it reads, how long it keeps it and what reaches your chat: [privacy notice](https://pipeyield.com/privacy).
 

@@ -13,7 +13,8 @@ Call `list_accounts` and `get_plan` together, first.
 
 - If the user must sign in or connect Google Ads, give the sign-in prompt or the Pipeyield link, and call `list_accounts` again when they have finished. If a call is refused or rate-limited, or there is no account, give the reason and stop.
 - Use client accounts only; if there are only manager accounts, say so and stop. Use the account the user named; if it isn't listed, say so and stop. With several accounts and none named, ask which one. Use the same customer ID on every call.
-- If `get_plan` says the first Google Ads lookup starts the free trial, the first line of the answer says that this answer can start the free trial (no card; not if that Google Ads account has already had one). Say nothing more about plans.
+- If `get_plan` says the first Google Ads lookup starts the free trial, the first line of the answer says that this answer can start the free trial (no card; not if that Google Ads account has already had one). Say nothing more about plans, except as the next rule says.
+- If any reply says that a trial has started or ended, the last line of the answer tells the user that, and what applies now. If that reply gives a plans link, add it to that line once, with no sales words.
 
 ## What to fix first
 
@@ -21,7 +22,7 @@ Call `review_search_terms` with the account. Its reply holds a list of what to f
 
 Only if the reply holds no such list, or the user asks for something it leaves out, look that part up:
 
-- `list_campaigns`: spend, conversions, cost per conversion, and impressions lost to budget. No conversions with at least 100 clicks: conversion tracking may be broken. That comes first, and nothing else may rest on conversions.
+- `list_campaigns`: spend, conversions, cost per conversion, and impressions lost to budget. No conversions from at least 150 clicks: conversion tracking is worth checking. From fewer clicks, that is too little data to say. Either way, that comes first, and nothing else may rest on conversions.
 - `list_ads`: ads the tool shows as disapproved. Ad strength alone is not a result.
 - `get_budget_pacing`: use the tool's own ahead or behind label, and label a projection "at this rate".
 - Keywords without results: the test in the wasted-spend skill.
