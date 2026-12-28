@@ -1,8 +1,8 @@
 {
-  "base": "plugin 0.3.4",
+  "base": "plugin 0.3.5",
   "sha256": {
     "plugin/.claude-plugin/icon.png": "88853b32865ab4b21d4ea73b744fe8afddc5366c0653ba5c9128c9f04076600e",
-    "plugin/.claude-plugin/plugin.json": "4ee2326d02e500a7b6002aad0a36e63776f7b4245eba5697b1cb0909203f898c",
+    "plugin/.claude-plugin/plugin.json": "b6901bfbdbb8944c35d1de87b2ce5288f65fbb8f8135f67e5423b8255b9b134e",
     "plugin/.mcp.json": "fab11f62da4322b848d4c54de781c50248bab6e703095344a53fbde1b3de3c26",
     "plugin/LICENSE": "6647f7037b0a60c84869eae0285e54609d73ea49dc893d6a88d10a95b749aeac",
     "plugin/README.md": "4da3546d50d9863505eed3b361b3c29a463040f2575a540725a938337ecf9ecb",
@@ -15,7 +15,7 @@
     "plugin/skills/search-terms/SKILL.md": "a467413783ffe5894ea0880694562b34f34cace967b8c3fb79b1c625e3dc6193",
     "plugin/skills/wasted-spend/SKILL.md": "f208682842b42dfa8dce4f22f41787b1bff00e368761b27e02c75a560f28979f",
     ".claude-plugin/marketplace.json": "14b04b776f78a9a632ec3361c346bc6ca2fcdcd2e03da302168e42a0d57b2533",
-    "server.json": "e67192621d3eca34c4c1beeacc71b2e2e6360269c9b59576bf0e771edd401c3d",
+    "server.json": "6e831726df81f486e9a01168d0cb8c7aa72455f54c6a8047fb883d79bde68498",
     ".gitignore": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793",
     ".github/workflows/pr-check.yml": "fdf59b969dc46b91d7829ba5ac1e30eff004adc75543c5ddc737886adfc1aa0b",
     "tests/check_repo.py": "e23816e53bdfed7554f479894df57c7fb7a93e72fb54fb2e0d64debba1118536",

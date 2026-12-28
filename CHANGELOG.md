@@ -2,6 +2,10 @@
 
 Notable changes.
 
+## [0.3.5] - 2026-12-28
+### Changed
+- The plugin's description and keywords are the same as in 0.3.2 again.
+
 ## [0.3.4] - 2026-12-28
 ### Added
 - Three skills: `performance-report` (how your campaigns did compared with the days before), `budget-pacing` (whether this month's spend is on pace) and `change-history` (recent changes in the account, from Google's change history of the last 28 days).
