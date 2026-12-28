@@ -1,0 +1,18 @@
+{
+  "base": "535e7e55fab739c5f60f27c9930041362ef4bfdd",
+  "sha256": {
+    "plugin/.claude-plugin/icon.png": "88853b32865ab4b21d4ea73b744fe8afddc5366c0653ba5c9128c9f04076600e",
+    "plugin/.claude-plugin/plugin.json": "9495f9466ebfa3614f318bef9a82440570217d26238395289c26ed80632c3310",
+    "plugin/.mcp.json": "fab11f62da4322b848d4c54de781c50248bab6e703095344a53fbde1b3de3c26",
+    "plugin/LICENSE": "6647f7037b0a60c84869eae0285e54609d73ea49dc893d6a88d10a95b749aeac",
+    "plugin/README.md": "362bf7f556a5564842f5345b15bc556bfa0b2bde882cd4a6bc11bd3d5459c749",
+    "plugin/skills/google-ads-analyst/SKILL.md": "fbc0ccb2e54239a881d65320d9927dad3d4560d7d17cdf68e6b8a62906a37c5e",
+    ".claude-plugin/marketplace.json": "14b04b776f78a9a632ec3361c346bc6ca2fcdcd2e03da302168e42a0d57b2533",
+    "server.json": "93a104c81f23ecd3343be2335f72d097a64c473b1bc31a5f0ada9c28e0600420",
+    ".gitignore": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793",
+    ".github/workflows/pr-check.yml": "09dcf9ff355e5e48dfa481611516ab5e2755c4394924c380b787bc6446435e12",
+    "tests/check_repo.py": "ea649af6d354a7833c92daba553dc363feade4ba913788410082422bc2b1e21b",
+    "LICENSE": "6647f7037b0a60c84869eae0285e54609d73ea49dc893d6a88d10a95b749aeac",
+    "icon.png": "88853b32865ab4b21d4ea73b744fe8afddc5366c0653ba5c9128c9f04076600e"
+  }
+}

@@ -1,11 +1,14 @@
 # Security
 
-To report a security problem in this plugin, or in Pipeyield's website or review service, email **hello@pipeyield.com**.
+## Report a problem
+Email hello@pipeyield.com with "Security" in the subject. Please do not open a public issue for a security problem. We aim to reply within 3 working days.
 
-Please include what you found and the steps to reproduce it. Please don't open a public issue for a security problem.
+Include what you did, what happened, and which AI tool and plugin version you used. Do not send real account data, passwords or keys.
 
-We read every report and reply by email.
+## What is in scope
+- Skill or workflow text that could make an agent act without approval, leak data, or follow instructions planted in a web page or file.
+- The Pipeyield connector at `https://app.pipeyield.com/mcp`.
+- The plugin manifests and install instructions.
 
-## What this repository holds
-
-The repository contains the Claude plugin in `plugin/` (five skills and the remote connector configuration), a repository check, CI and documentation. The hosted review runs on Pipeyield's server. The plugin uses Pipeyield's connector for connected Google Ads reviews.
+## What the plugin runs
+The skills are Markdown. The plugin ships no hooks and no executables for your machine. `scripts/` holds the checks that run on this repository in GitHub Actions.

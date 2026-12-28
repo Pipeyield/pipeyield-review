@@ -1,0 +1,45 @@
+# Conversion tracking: is it counting the right things
+
+Check that the conversion actions in a Google Ads account are primary where they should be, count the right way, and still record. Work from a conversion actions list pasted into the chat. This step changes nothing.
+
+## Inputs
+- **Required:** the conversion actions from the Google Ads conversions page, pasted: name, category, source, count setting (Every or One), primary or secondary, status, last conversion date.
+- **Asked if missing:** what the business counts as a real outcome (a lead, a call, a sale) and how it records them.
+- **Optional:** the lead or sale count from the business's own records for the same period.
+
+## Steps
+1. If no list is given, say the verdict is not checked and give the steps to find the list in Google Ads. Stop there.
+2. For each action, note primary or secondary, count setting and last conversion date.
+3. Apply the conversion rules in [money-rules.md](../shared/money-rules.md) §10: spend for 7 days with no primary conversion is a "check"; 14 days is "broken" until shown otherwise.
+4. Check the count setting against what the action records ([money-rules.md](../shared/money-rules.md) §10): leads and calls usually One; sales with several items usually Every. Website actions default to Every and calls from ads to One (answer 3438531), so a website lead form left on Every overcounts leads.
+5. Check that no secondary action is counted as a primary one, and that a lead isn't counted twice (for example from a form and a thank-you page).
+6. Compare with the business's own count, if given. A gap is a finding, not proof of a cause.
+7. Give the steps to fix each issue in Google Ads, ranked by spend at stake.
+
+## Rules
+- A change to the count setting applies only to future conversions; say so before any suggestion.
+- Never say which cause is the real one from a list alone.
+- This step changes nothing.
+
+## Output
+1. Verdict: working, check, or broken, with the window.
+2. Table: action, primary or secondary, count setting, last conversion, issue.
+3. Issues ranked by spend at stake.
+4. Steps for Google Ads, for the person to follow.
+5. Not checked.
+
+## Worked example
+
+Pasted (fictional Riverside Plumbing):
+| Action | Category | Primary | Count | Last conversion | Verdict |
+|---|---|---|---|---|---|
+| Form submit | Lead | Yes | One | 8 Dec | Working |
+| Call from ad | Phone call | Yes | One | 3 Nov | Broken: no call conversion for 36 days while $1,540.00 was spent in the last 30 days |
+| Thank-you page | Page view | No | Every | 8 Dec | Secondary, observation only |
+Steps for the call action: check the call reporting and the phone number settings in Google Ads, then make a test call. We don't know the cause from the paste.
+
+## Sources
+
+- [Google Ads Help: About conversion counting options](https://support.google.com/google-ads/answer/3438531)
+- [Google Ads Help: About primary and secondary conversion actions](https://support.google.com/google-ads/answer/11461796)
+- [Google Ads Help: Understand your conversion tracking data](https://support.google.com/google-ads/answer/6270625)

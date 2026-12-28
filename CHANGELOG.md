@@ -2,6 +2,12 @@
 
 Notable changes.
 
+## Free skill pack - 2026-12-28
+### Added
+- Free Google Ads, SEO and GEO skills: 36 skill folders in all. Each folder has a `SKILL.md` file and works on its own, from figures you paste or a page address.
+- The Google Ads skills that can read a connected account are listed on their own in the README. None of them needs the connector: without it you paste your figures.
+- A ready prompt for negative keywords from a search terms report, with the steps to get the report.
+
 ## [0.3.3] - 2026-12-28
 ### Changed
 - The plugin's display name is Google Ads Audit & PPC Agent by Pipeyield, and its description and keywords are updated.
