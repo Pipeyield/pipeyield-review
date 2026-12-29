@@ -23,6 +23,9 @@ Nothing here changes a Google Ads account. Every step is yours to take.
 3. "Riverside Plumbing, plumbing repairs, last 90 days. I don't know my target cost per conversion. Four wasted search terms contain 'repair', and the account bids on 'water heater repair'. Which negative keywords can I add safely? [paste the search terms]"
 4. "Riverside Plumbing: I can spend $1,500 a month on Google Ads. I don't know my cost per click or conversion rate, so use a published benchmark and name it. What will it buy?"
 
+## What is read and sent
+Claude reads what you paste and the pages of a website you name. If you ask for a published benchmark, it may also search the web and open the source page. The landing page check may send that page's address to Google's PageSpeed Insights once, to measure its speed. The skills send nothing to Pipeyield.
+
 ## Licence
 MIT. See LICENSE.
 
