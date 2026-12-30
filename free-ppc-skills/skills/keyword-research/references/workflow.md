@@ -44,7 +44,7 @@ Input: "Family law solicitor in Leeds, divorce and child arrangements, fixed-fee
 | Compare | "best divorce solicitors leeds", "divorce solicitor cost uk" | compare |
 | SEO only | "how long does a divorce take uk", "what is a child arrangements order" | learn |
 
-Starter negatives: jobs, salary, training, course, apprenticeship, "legal aid" (if not offered), "diy divorce", "online divorce" (if not offered), "how to".
+Starter negatives: jobs, salary, training, course, apprenticeship, "legal aid" (if not offered), "diy divorce", "online divorce" (if not offered), "how to become".
 Volume: not checked. To add it, open Keyword Planner → Discover new keywords, copy the keyword ideas table and paste it here.
 
 ### 2. A software seller (how-to searches)
@@ -61,7 +61,7 @@ Input: "HR software for UK small businesses: holiday tracking, staff records and
 
 How-to searches: "how to write an hr policy" and "how to calculate holiday entitlement" are on the product's own topic, so for a software seller they are not off-topic ([money-rules.md](money-rules.md) §3a). They stay as SEO topics, and "how to" is not a starter negative here. If they later show up in the search terms, §3a judges them: ask, or keep. A how-to with a job word, such as "how to become an hr manager", is still off-topic.
 
-Starter negatives: jobs, careers, salary, course, training, certification, apprenticeship, free (no free version is offered), "how to become".
+Starter negatives: course, apprenticeship, internship, "how to become". Add free only if nothing is free, neither a version nor a trial. Left out: jobs, hiring, careers, salary, training and certification, because people looking for HR software type them too ("software to post jobs", "salary management software", "certification tracking software"). Job seekers' searches with those words can still get through; look for them in the first search terms check.
 Volume: not checked. To add it, open Keyword Planner → Discover new keywords, copy the keyword ideas table and paste it here.
 
 ## Sources

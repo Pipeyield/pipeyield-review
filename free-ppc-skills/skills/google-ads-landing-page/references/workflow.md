@@ -29,7 +29,7 @@ Check whether a page is ready for paid traffic and rank the fixes by likely effe
 1. Verdict in one line.
 2. Check table: check, result, evidence, fix.
 3. Top 3 fixes in order.
-4. For clicks or spend by landing page, ask the person to paste landing-page report rows with the page address, clicks, spend and date range. The connected audit does not supply those figures by page.
+4. For clicks or spend by landing page, ask the person to paste landing-page report rows with the page address, clicks, spend and date range.
 
 ## Worked example
 

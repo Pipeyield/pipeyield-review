@@ -47,7 +47,7 @@ Input: `https://summitroofrepair.example` (fictional), Denver metro, $1,500 a mo
 - Clicks a month: 1,500 ÷ 9.00 = 166. Ad groups supported: 1 (166 ÷ 100). A second ad group needs $1,800 a month (200 clicks × $9.00).
 - Plan: 1 campaign "Search - Roof Repair - Denver", 1 ad group "Roof repair" ("roof repair denver", [roof repair denver], "roof leak repair", "emergency roof repair", "roofer near me"…); "Roof replacement" held until the budget allows.
 - Bidding: Maximize clicks, CPC cap $9.00, until calls and forms are tracked; then Maximize conversions; a CPA target only after 30 conversions in 30 days. Daily budget $49.34 (1,500 ÷ 30.4).
-- Negatives: jobs, salary, training, diy, "how to", "roofing supplies", "metal roofing sheets".
+- Negatives: careers, salary, apprenticeship, training, diy, "how to fix", "how to repair", "roofing supplies", "metal roofing sheets". Left out: jobs and hiring, because customers can type "small roofing jobs" and "hiring a roofer". Job seekers' searches with those words can still get through; look for them on day 7.
 - Checklist: call and form conversions tested with a real call and a test form; campaign created paused; review on day 7 and day 30.
 
 ## Sources
