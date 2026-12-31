@@ -2,7 +2,7 @@
 
 Paste a Google Ads search terms report and get negative keywords to add. Plus free skills for ad copy, keywords, campaign plans, budgets, landing pages and policy checks. No account needed.
 
-To find wasted searches in your live Google Ads account instead of pasting a report, add Pipeyield to Claude: https://pipeyield.com/claude?utm_source=github&utm_medium=readme
+For Google Ads, we also sell a product that connects to your account, so you don't have to copy and paste your data. Add Pipeyield to Claude: https://pipeyield.com/claude
 
 Each skill works on its own. Paste your search terms, ad text, keywords, budget figures or a landing page address into the chat, and the skill gives you the result and the steps to take. A skill may ask a few short questions first, such as what you sell and where. If you don't know a figure, it says how to find it or shows the formula. The skills follow fixed money rules: never exclude a search term that converts, and show the formula behind each figure.
 

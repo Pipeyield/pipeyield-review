@@ -10,22 +10,22 @@ Turn a Google Ads search terms report into a negative keyword list with fixed mo
 ## Steps
 1. Read the pasted rows. Map headers in any language or version to: term, campaign, ad group, keyword, match type, clicks, impressions, cost, conversions. Strip currency signs and thousands separators. Drop total rows and rows without a term (Google leaves out low-volume terms for privacy; say the report doesn't show every search).
 2. Note the window (days) and currency.
-3. Tracking gate ([money-rules.md](money-rules.md) §3). If it trips, say so first and use relevance rules only.
+3. Tracking gate (money-rules §3). If it trips, say so first and use relevance rules only.
 4. Set the comparison CPA (§2): the target, else cost ÷ conversions of the rows that stay in, without brand campaigns and without searches for the business's own name. Say what was left out.
 5. Give every term a verdict (§3a): Exclude (off-topic), Exclude (no results), Watch, Keep, Never.
 6. Find repeated fragments (1-3 words) across off-topic terms; make phrase negatives where §3b allows.
 7. Conflict check: test every negative, whatever its match type (broad, phrase or exact), against every keyword you know of (the file's keyword column, plus any list given) and against every term in the report that converted. Drop any that would block a keyword or a converting term, and report which keyword or search it would block. Then do the customer check (§3b) for every broad and phrase negative.
 8. Choose the level: the campaign each term ran in; a shared list only for negatives that belong in 3 or more campaigns.
-9. Work out, per [money-rules.md](money-rules.md) §3c: **Waste** a month (off-topic terms only) and **Spent with no results** a month (no-results terms), each as spend × 30.42 ÷ days in window, saying it was scaled.
+9. Work out, per money-rules §3c: **Waste** a month (off-topic terms only) and **Spent with no results** a month (no-results terms), each as spend × 30.42 ÷ days in window, saying it was scaled.
 
 ## Rules
-- All thresholds from [money-rules.md](money-rules.md) §1-3b. Never loosen a number to find more waste.
+- All thresholds from money-rules §1-3b. Never loosen a number to find more waste.
 - Negative syntax: `word` broad, `"words"` phrase, `[words]` exact. Negatives don't cover close variants, synonyms or plurals; add the plural or synonym yourself when it's also wasted.
 - Never exclude: a term with any conversion, brand or product names, a term identical to a keyword.
 - Off-topic needs a reason in words (jobs, DIY, place not served, product not sold). When it depends on the business (for example "free" when free quotes might be offered), ask instead of guessing. An off-topic search doesn't make each of its words a negative: the customer check decides that (§3b).
-- Every money figure you quote, subtotals included, is worked out with a script by [money-rules.md](money-rules.md) §3c (add raw costs, round once). Never add rounded figures by eye.
+- Every money figure you quote, subtotals included, is worked out with a script by money-rules §3c (add raw costs, round once). Never add rounded figures by eye.
 - The negative table always shows the Level column (campaign, ad group or shared list).
-- Never propose a negative that fails [money-rules.md](money-rules.md) §3b, not as "optional" and not in the paste block. A one-off off-topic query gets an exact negative.
+- Never propose a negative that fails money-rules §3b, not as "optional" and not in the paste block. A one-off off-topic query gets an exact negative.
 - Never infer the campaign's location option ("Presence" or "Presence or interest") from place names in search terms: people inside the area also search with other places' names. Only place negatives stop those searches.
 - When the tracking gate trips, say tracking "may be broken" (§3), never "almost always" or "is broken", and don't add a "likeliest cause".
 - Limits: up to 20 shared negative lists per account, 5,000 negatives each.
@@ -47,7 +47,7 @@ Input: 90 days of search terms pasted from "Riverside Plumbing" (fictional, Sacr
 | plumber jobs sacramento | 3 | 14.10 | 0 | Exclude, off-topic (jobs) | `[plumber jobs sacramento]` (exact) |
 | how to fix a leaking tap | 6 | 9.60 | 0 | Exclude, off-topic (DIY) | `[how to fix a leaking tap]` |
 | emergency plumber near me | 41 | 388.50 | 9 | Keep | |
-| water heater installation cost | 12 | 96.00 | 0 | Watch (1.6 × CPA) | check again at $300 |
+| water heater replacement cost | 12 | 96.00 | 0 | Watch (1.6 × CPA) | check again at $300 |
 | tankless water heater repair | 15 | 142.20 | 0 | Watch (2.4 × CPA) | check again at $300 |
 | plumber reno nv | 4 | 22.40 | 0 | Exclude, off-topic (place not served) | `[plumber reno nv]` (exact) |
 | riverside plumbing reviews | 7 | 11.90 | 0 | Never (brand) | |
@@ -59,13 +59,13 @@ Summary: 10 terms, about $885.60 over 90 days (added up by hand: excluded $54.50
 
 ## Sources
 
-- [Google Ads Help: About negative keywords](https://support.google.com/google-ads/answer/2453972)
-- [Google Ads Help: Account limits](https://support.google.com/google-ads/answer/6372658)
-- [Google Ads Help: Add keywords (10-word limit)](https://support.google.com/google-ads/answer/7476658)
-- [Google Ads API: system limits (80 characters)](https://developers.google.com/google-ads/api/docs/best-practices/system-limits)
-- [Google Ads Help: Search terms report](https://support.google.com/google-ads/answer/2472708)
-- [Optmyzr: keywords not converting (2-3 × target CPA)](https://www.optmyzr.com/blog/google-ads-keywords-not-converting/)
-- [Rule of three (statistics)](https://en.wikipedia.org/wiki/Rule_of_three_%28statistics%29)
-- [Adalysis: n-gram analysis for search terms](https://adalysis.com/blog/n-gram-analysis-the-secret-to-scalable-search-term-management-in-google-ads/)
-- [Store Growers: negative keywords](https://www.storegrowers.com/negative-keywords/)
-- [Search Engine Journal: negative keywords](https://www.searchenginejournal.com/negative-keywords/489770/)
+- Google Ads Help: About negative keywords, answer 2453972
+- Google Ads Help: Account limits, answer 6372658
+- Google Ads Help: Add keywords (10-word limit), answer 7476658
+- Google Ads API: system limits (80 characters)
+- Google Ads Help: Search terms report, answer 2472708
+- Optmyzr: keywords not converting (2-3 × target CPA)
+- Wikipedia: Rule of three (statistics)
+- Adalysis: n-gram analysis for search terms
+- Store Growers: negative keywords
+- Search Engine Journal: negative keywords

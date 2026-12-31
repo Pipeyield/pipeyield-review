@@ -30,7 +30,7 @@ If the account (or the campaign being judged) spent at least **3 × the comparis
 | Verdict | Rule (all parts must hold) | Why |
 |---|---|---|
 | **Exclude (off-topic)** | The term asks for something the business doesn't offer (jobs, careers, salary, free when the business doesn't offer it free (ask if unsure), DIY or how-to when it sells a service (for software and SaaS, a how-to query on the product's own topic is not off-topic: ask, or keep), a place it doesn't serve, a product it doesn't sell, another company's login or support). Any spend. | Meaning, not numbers: one click is enough when the term can never buy |
-| **Exclude (no results)** | 0 conversions, spend ≥ **5 × comparison CPA**, and ≥ **10 clicks** | In a list of hundreds of searches, some healthy ones show zero conversions by luck at 2 × CPA; at 5 × CPA the chance is about 0.7% for each ([ppc-math.md](ppc-math.md)). 10 clicks stops one expensive click deciding it |
+| **Exclude (no results)** | 0 conversions, spend ≥ **5 × comparison CPA**, and ≥ **10 clicks** | In a list of hundreds of searches, some healthy ones show zero conversions by luck at 2 × CPA; at 5 × CPA the chance is about 0.7% for each (ppc-math). 10 clicks stops one expensive click deciding it |
 | **Watch** | 0 conversions, not off-topic, and not yet Exclude (no results) | Not enough evidence yet. Check again at 5 × CPA, or at 10 clicks if spend is already past 5 × CPA |
 | **Keep** | Any conversion in the window | A converting term is never excluded. It is **costly** when its cost per conversion ≥ 1.5 × comparison CPA: list it with its spend and conversions, and suggest no change from it |
 | **Never exclude** | The business's own brand or product names; a term identical to a keyword the account bids on | Brand traffic is the cheapest; excluding a bid keyword blocks it entirely |
@@ -85,7 +85,7 @@ Pause a keyword when it has **0 conversions**, spend ≥ **5 × comparison CPA**
 - Ad strength is Google's guide to variety, not a result. Never pause an ad on ad strength alone.
 
 ## 8. Ranking findings
-Rank every list of fixes by **money a month at stake** (computed with [ppc-math.md](ppc-math.md)), largest first. Ties: reversible before irreversible, then smaller before larger change. Show the top 5; offer the rest.
+Rank every list of fixes by **money a month at stake** (computed with ppc-math), largest first. Ties: reversible before irreversible, then smaller before larger change. Show the top 5; offer the rest.
 
 ## 9. Planning a new campaign (no account data yet)
 - **Expected CPC:** the person's own figure or the Keyword Planner top-of-page bid (high range), never invented. If neither is known, ask and show the budget check as a formula.

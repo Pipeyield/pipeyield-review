@@ -10,11 +10,11 @@ Plan a first Google Ads Search campaign that can learn within a month on the bud
 ## Steps
 1. Read the site: what's sold, places served, proof, how people convert (phone, form, booking, cart).
 2. Goal: pick one primary conversion and how it will be tracked and tested before launch.
-3. Keywords: build themes, match types and starter negatives with [keyword-rules.md](keyword-rules.md). Paid themes only (buy now, compare).
-4. Budget check ([money-rules.md](money-rules.md) §9): clicks a month = budget ÷ CPC, rounded down. Ad groups the budget supports = clicks a month ÷ 100, rounded down, at most 5. Under 100 clicks a month: 1 ad group, labelled "Slow to learn", with the budget that reaches 100 clicks (100 × CPC). Keep the best themes up to that number; list the rest as "when the budget allows" with the total monthly budget that would include each (100 × CPC × number of ad groups).
+3. Keywords: build themes, match types and starter negatives with keyword-rules. Paid themes only (buy now, compare).
+4. Budget check (money-rules §9): clicks a month = budget ÷ CPC, rounded down. Ad groups the budget supports = clicks a month ÷ 100, rounded down, at most 5. Under 100 clicks a month: 1 ad group, labelled "Slow to learn", with the budget that reaches 100 clicks (100 × CPC). Keep the best themes up to that number; list the rest as "when the budget allows" with the total monthly budget that would include each (100 × CPC × number of ad groups).
 5. Settings: bidding per §9 (Maximize clicks with a CPC cap until conversions are tracked; Maximize conversions once tracking is verified; a CPA target only after 30 conversions in 30 days); Search partners and Display off; location "Presence" for local businesses (say Google's default is "Presence or interest", and why we change it); language; schedule all hours unless calls can only be answered in business hours.
-6. Ads: one responsive search ad per ad group, following [ad-text-rules.md](ad-text-rules.md), with claims from the site only.
-7. Assets: 4 sitelinks, 4 callouts, 1 structured snippet, a call asset if calls are a goal, following [asset-rules.md](asset-rules.md).
+6. Ads: one responsive search ad per ad group, following ad-text-rules, with claims from the site only.
+7. Assets: 4 sitelinks, 4 callouts, 1 structured snippet, a call asset if calls are a goal, following asset-rules.
 8. Launch checklist and review dates.
 
 ## Rules
@@ -43,7 +43,7 @@ Plan a first Google Ads Search campaign that can learn within a month on the bud
 
 ## Worked example
 
-Input: `https://summitroofrepair.example` (fictional), Denver metro, $1,500 a month, goal: phone calls and quote forms. Keyword Planner high top-of-page bid for "roof repair denver": $9.00.
+Input: the website of Summit Roof Repair (fictional), Denver metro, $1,500 a month, goal: phone calls and quote forms. Keyword Planner high top-of-page bid for "roof repair denver": $9.00.
 - Clicks a month: 1,500 ÷ 9.00 = 166. Ad groups supported: 1 (166 ÷ 100). A second ad group needs $1,800 a month (200 clicks × $9.00).
 - Plan: 1 campaign "Search - Roof Repair - Denver", 1 ad group "Roof repair" ("roof repair denver", [roof repair denver], "roof leak repair", "emergency roof repair", "roofer near me"…); "Roof replacement" held until the budget allows.
 - Bidding: Maximize clicks, CPC cap $9.00, until calls and forms are tracked; then Maximize conversions; a CPA target only after 30 conversions in 30 days. Daily budget $49.34 (1,500 ÷ 30.4).
@@ -52,12 +52,12 @@ Input: `https://summitroofrepair.example` (fictional), Denver metro, $1,500 a mo
 
 ## Sources
 
-- [Google Ads Help: Location options](https://support.google.com/google-ads/answer/1722038)
-- [Google Ads Help: Search partners](https://support.google.com/google-ads/answer/1722047)
-- [Google Ads Help: Bid strategy statuses (learning)](https://support.google.com/google-ads/answer/13020501)
-- [Google Ads Help: Smart Bidding on Display (20% step, wait a week)](https://support.google.com/google-ads/answer/10276704)
-- [Google Ads Help: Target CPA](https://support.google.com/google-ads/answer/6268632)
-- [Google Ads Help: Target ROAS](https://support.google.com/google-ads/answer/6268637)
-- [Google Ads Help: Add keywords (10-word limit)](https://support.google.com/google-ads/answer/7476658)
-- [Google Ads API: system limits (80 characters)](https://developers.google.com/google-ads/api/docs/best-practices/system-limits)
-- [Store Growers: Google Ads for ecommerce (budget ≥ 1 × CPA; 30 conversions before targets)](https://www.storegrowers.com/google-ads-ecommerce/)
+- Google Ads Help: Location options, answer 1722038
+- Google Ads Help: Search partners, answer 1722047
+- Google Ads Help: Bid strategy statuses (learning), answer 13020501
+- Google Ads Help: Smart Bidding on Display (20% step, wait a week), answer 10276704
+- Google Ads Help: Target CPA, answer 6268632
+- Google Ads Help: Target ROAS, answer 6268637
+- Google Ads Help: Add keywords (10-word limit), answer 7476658
+- Google Ads API: system limits (80 characters)
+- Store Growers: Google Ads for ecommerce (budget ≥ 1 × CPA; 30 conversions before targets)

@@ -15,7 +15,7 @@ Totals first, rates second: a blended CPA is total cost ÷ total conversions, ne
 
 ## Periods
 - Monthly from daily: daily × 30.4 (the figure Google uses for a daily budget's monthly charge limit).
-- Monthly from a window: amount in window × 30.42 ÷ days in window (an average month, about 365 ÷ 12; [money-rules.md](money-rules.md) §3c). Not the 30.4 above, which is Google's charge limit.
+- Monthly from a window: amount in window × 30.42 ÷ days in window (an average month, about 365 ÷ 12; money-rules §3c). Not the 30.4 above, which is Google's charge limit.
 - Compare like with like: two periods of the same length, and weekdays matched when the business is weekday-driven.
 
 ## From budget to results (planning)
@@ -35,7 +35,7 @@ Totals first, rates second: a blended CPA is total cost ÷ total conversions, ne
 | Target cost per lead (default) | 70% of break-even, unless the person gives their own target. Say it's our default. |
 
 ## Is a zero-conversion result real or bad luck?
-If an item converted at the comparison rate (the comparison CPA, [money-rules.md](money-rules.md) §2), the expected conversions for its spend are spend ÷ CPA. The chance of still seeing zero conversions by luck alone is:
+If an item converted at the comparison rate (the comparison CPA, money-rules §2), the expected conversions for its spend are spend ÷ CPA. The chance of still seeing zero conversions by luck alone is:
 
 **P(zero by luck) = e^(−spend ÷ CPA)**
 
@@ -47,7 +47,7 @@ If an item converted at the comparison rate (the comparison CPA, [money-rules.md
 | 3 × CPA | 5% |
 | 5 × CPA | 0.7% |
 
-The waste thresholds in [money-rules.md](money-rules.md) come from this table.
+The waste thresholds in money-rules come from this table.
 
 Clicks needed to expect at least one conversion with 95% confidence at conversion rate p: about 3 ÷ p (300 clicks at 1%, 60 at 5%).
 

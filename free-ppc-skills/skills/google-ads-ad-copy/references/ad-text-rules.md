@@ -29,4 +29,4 @@ Not allowed: repeated punctuation ("!!"), emoji, decorative symbols such as star
 None by default. Pin only text that must appear in a fixed place (for example a legal line). Pinning cuts the combinations Google can test and can lower ad strength.
 
 ## Testing
-From [money-rules.md](money-rules.md) §7: run the new ad beside the old one; no winner before each ad has 100 clicks, 1,000 impressions and 7 days of data; decisions on conversions need 15 per ad. Ad strength is a hint about variety, not a result.
+From money-rules §7: run the new ad beside the old one; no winner before each ad has 100 clicks, 1,000 impressions and 7 days of data; decisions on conversions need 15 per ad. Ad strength is a hint about variety, not a result.
