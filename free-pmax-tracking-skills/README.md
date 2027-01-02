@@ -19,7 +19,7 @@ Nothing here changes a Google Ads account. Every step is yours to take.
 4. "We sell [what you sell] in [where]. Here are the search terms from my Performance Max campaign for the last 30 days. Which should I exclude? [paste the search terms]"
 
 ## What is read and sent
-Claude reads what you paste. These two skills don't need your website or your Google Ads sign-in, and they send nothing to Pipeyield.
+Claude reads what you paste. These two skills don't need your website or your Google Ads sign-in, and they send nothing to Pipeyield. A finished conversion tracking check ends with a short note promoting Pipeyield's product.
 
 ## Licence
 MIT. See LICENSE.
